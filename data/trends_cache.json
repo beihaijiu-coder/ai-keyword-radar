@@ -2318,5 +2318,21 @@
   "ai just": {
     "interest": 44,
     "checked_at": "2026-11-28T04:38:55.679186+00:00"
+  },
+  "has ai just": {
+    "interest": 22,
+    "checked_at": "2026-11-29T03:36:36.020227+00:00"
+  },
+  "has ai just cracked": {
+    "interest": 0,
+    "checked_at": "2026-11-29T03:36:46.027892+00:00"
+  },
+  "ai just cracked": {
+    "interest": 1,
+    "checked_at": "2026-11-29T03:36:56.037180+00:00"
+  },
+  "ai just cracked internet": {
+    "interest": 0,
+    "checked_at": "2026-11-29T03:37:06.001839+00:00"
   }
 }

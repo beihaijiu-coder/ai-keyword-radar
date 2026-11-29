@@ -1,0 +1,18 @@
+{
+  "term": "Has AI just cracked",
+  "slug": "has-ai-just-cracked",
+  "first_seen": "2026-11-29",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 100,
+  "source_diversity_score": 33,
+  "opportunity_score": 83,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "example_links": [
+    "https://www.nature.com/articles/d41586-026-03875-6"
+  ]
+}

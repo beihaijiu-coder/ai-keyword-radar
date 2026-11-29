@@ -1,5 +1,5 @@
 {
-  "term": "let AI",
+  "term": "Let AI",
   "slug": "let-ai",
   "first_seen": "2026-06-23",
   "sources": [
@@ -13,7 +13,8 @@
   "opportunity_score": 68,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/",
-    "https://www.stackbuilders.com/insights/let-ai-debug-dynamodb-without-giving-it-your-aws-credentials/"
+    "https://github.com/SeanFDZ/agentbridge",
+    "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
+    "https://aronbijl.com/blog/the-ghost-in-the-bibliography"
   ]
 }
