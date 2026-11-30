@@ -1,0 +1,20 @@
+{
+  "term": "Google AI features",
+  "slug": "google-ai-features",
+  "first_seen": "2026-11-30",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 98,
+  "source_diversity_score": 33,
+  "opportunity_score": 82,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "example_links": [
+    "https://abc7.com/post/lausd-blocks-google-ai-features-tech-giant-threatens-cut-schools-search-access/20091041/",
+    "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
+    "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1"
+  ]
+}

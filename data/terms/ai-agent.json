@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 10,
+  "mention_count_recent": 13,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 10; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 13; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.matchbit.ai/",
-    "https://github.com/openlit/openlit",
-    "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
-    "https://fleetlayer.ai/",
-    "https://news.ycombinator.com/item?id=50675433"
+    "https://www.quantable.com/analytics/how-much-agentic-traffic/",
+    "https://github.com/policygate-ai/evidence-verifier",
+    "https://vinithavn.substack.com/p/understanding-and-building-an-ai",
+    "https://arachnode-gateway.onrender.com/challenge",
+    "https://calyban.com/"
   ]
 }

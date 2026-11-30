@@ -1,5 +1,5 @@
 {
-  "term": "AI Bots",
+  "term": "AI bots",
   "slug": "ai-bots",
   "first_seen": "2026-10-03",
   "sources": [
@@ -13,9 +13,7 @@
   "opportunity_score": 72,
   "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://blog.miloslavhomer.cz/overwhelmed-by-ai-bots/",
-    "https://chatwithwork.com/",
-    "https://news.ycombinator.com/item?id=50609568",
-    "https://www.giuliomagnifico.dev/apps/smartesto/"
+    "https://github.com/insanai/sibuna",
+    "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
   ]
 }

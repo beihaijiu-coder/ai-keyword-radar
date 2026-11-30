@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 8,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
   "opportunity_score": 75,
-  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/alkhatibdev/dpolens",
     "https://deepwissen.com/articles/why-i-built-preflight/",
     "https://github.com/slashman413/cowork",
     "https://github.com/skeeto/prospero",
-    "https://github.com/Stak-Technologies/machine-load",
-    "https://soundetch.org"
+    "https://github.com/Stak-Technologies/machine-load"
   ]
 }

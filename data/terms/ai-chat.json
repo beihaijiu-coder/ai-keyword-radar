@@ -1,5 +1,5 @@
 {
-  "term": "AI chat",
+  "term": "AI Chat",
   "slug": "ai-chat",
   "first_seen": "2026-06-13",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 62,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor",
-    "https://github.com/MiTLN/OwnOwl-iPhone",
-    "https://github.com/aanthonymax/copilotkit-generative-ui-example"
+    "https://nuv1.com/",
+    "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
+    "https://makeprog.com/Products/VirtualProg/help/quanta.html"
   ]
 }

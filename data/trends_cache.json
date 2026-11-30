@@ -2334,5 +2334,41 @@
   "ai just cracked internet": {
     "interest": 0,
     "checked_at": "2026-11-29T03:37:06.001839+00:00"
+  },
+  "ai capabilities": {
+    "interest": 20,
+    "checked_at": "2026-11-30T04:03:46.854901+00:00"
+  },
+  "google ai features": {
+    "interest": 2,
+    "checked_at": "2026-11-30T04:03:56.863901+00:00"
+  },
+  "code driven ai": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:04:06.749100+00:00"
+  },
+  "code driven ai illustrations": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:04:16.768494+00:00"
+  },
+  "ai illustrations": {
+    "interest": 1,
+    "checked_at": "2026-11-30T04:04:26.711282+00:00"
+  },
+  "ai illustrations more": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:04:36.795611+00:00"
+  },
+  "ai illustrations more useful": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:04:46.805894+00:00"
+  },
+  "ai bots wreak": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:04:56.672142+00:00"
+  },
+  "ai bots wreak havoc": {
+    "interest": 0,
+    "checked_at": "2026-11-30T04:05:06.756086+00:00"
   }
 }
