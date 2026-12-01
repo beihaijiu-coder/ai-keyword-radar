@@ -3,18 +3,19 @@
   "slug": "open-source",
   "first_seen": "2026-07-30",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 71,
-  "source_diversity_score": 33,
-  "opportunity_score": 71,
+  "source_diversity_score": 67,
+  "opportunity_score": 78,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://enblog.eischmann.cz/2026/07/23/how-ai-is-changing-open-source/",
-    "https://aicontentfootprint.com/",
-    "https://www.puppet.com/blog/ai-open-source"
+    "https://github.com/aidevs-pt/arrumo-video-editor",
+    "https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   ]
 }
