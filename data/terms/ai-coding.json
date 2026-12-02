@@ -13,10 +13,10 @@
   "opportunity_score": 75,
   "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/alkhatibdev/dpolens",
-    "https://deepwissen.com/articles/why-i-built-preflight/",
-    "https://github.com/slashman413/cowork",
-    "https://github.com/skeeto/prospero",
-    "https://github.com/Stak-Technologies/machine-load"
+    "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+    "https://harnessboard.dev/",
+    "https://dial.rootatlas.dev/",
+    "https://gitdb.net",
+    "https://verygood.ventures/blog/building-with-an-agent-fleet/"
   ]
 }

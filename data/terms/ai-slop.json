@@ -5,16 +5,17 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 58,
   "source_diversity_score": 33,
-  "opportunity_score": 66,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 70,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-    "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-    "https://github.com/AntonioCardenas/unmistakable"
+    "https://advent-of-slop.quesma.com/",
+    "https://blog.est.im/2026/stderr-34",
+    "https://jamescosullivan.substack.com/p/human-slop-ai-slop",
+    "https://www.youtube.com/watch?v=ASPimIeI-_8"
   ]
 }

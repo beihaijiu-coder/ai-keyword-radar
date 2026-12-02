@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-12-01T11:38:41.447789+00:00",
+  "updated_at": "2026-12-02T18:04:33.163965+00:00",
   "terms": [
-    {
-      "term": "Local AI",
-      "slug": "local-ai",
-      "first_seen": "2026-06-10",
-      "sources": [
-        "hackernews",
-        "rss"
-      ],
-      "mention_count_recent": 5,
-      "mention_count_history": 1,
-      "velocity_score": 100,
-      "search_gap_score": 73,
-      "source_diversity_score": 67,
-      "opportunity_score": 83,
-      "trend_note": "Recent mentions: 5; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://litmusnvr.com/",
-        "https://news.ycombinator.com/item?id=50712094",
-        "https://news.ycombinator.com/item?id=50708743",
-        "https://twitter.com/itsalltruffles/status/2127462674107859063",
-        "https://localbakery.co"
-      ]
-    },
     {
       "term": "Hi HN",
       "slug": "hi-hn",
@@ -31,61 +8,145 @@
       "sources": [
         "hackernews"
       ],
+      "mention_count_recent": 9,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 99,
+      "source_diversity_score": 33,
+      "opportunity_score": 86,
+      "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://pine.pmnd.re/",
+        "https://regentis.ai/",
+        "https://playglagol.tech/",
+        "https://keyfern.com/",
+        "https://visualci.com"
+      ]
+    },
+    {
+      "term": "Siri AI",
+      "slug": "siri-ai",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 94,
+      "source_diversity_score": 33,
+      "opportunity_score": 84,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://nitter.cf/itspdfu/status/2126710709337948615",
+        "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+        "https://macdailynews.com/2026/12/01/apple-slashes-siri-ai-daily-limits-by-up-to-94-percent-in-ios-27-3-even-for-icloud-subscribers/",
+        "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+      ]
+    },
+    {
+      "term": "Hey HN",
+      "slug": "hey-hn",
+      "first_seen": "2026-06-11",
+      "sources": [
+        "hackernews"
+      ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 99,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://getresident.app",
+        "https://artspark.ai/knit",
+        "https://swb.one"
+      ]
+    },
+    {
+      "term": "AI coding agents",
+      "slug": "ai-coding-agents",
+      "first_seen": "2026-08-28",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
       "source_diversity_score": 33,
       "opportunity_score": 82,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://github.com/vicotrbb/cubebot",
-        "https://github.com/treeol/hisn",
-        "https://keen.cloud"
+        "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+        "https://gitdb.net",
+        "https://verygood.ventures/blog/building-with-an-agent-fleet/"
       ]
     },
     {
-      "term": "AI video",
-      "slug": "ai-video",
-      "first_seen": "2026-06-10",
+      "term": "coding agent",
+      "slug": "coding-agent",
+      "first_seen": "2026-06-06",
       "sources": [
-        "hackernews",
-        "rss"
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 76,
+      "source_diversity_score": 33,
+      "opportunity_score": 77,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://harnessboard.dev/",
+        "https://github.com/plexe-ai/pocketeng",
+        "https://dial.rootatlas.dev/",
+        "https://howdunnit.com/"
+      ]
+    },
+    {
+      "term": "AI coding",
+      "slug": "ai-coding",
+      "first_seen": "2026-08-27",
+      "sources": [
+        "hackernews"
       ],
       "mention_count_recent": 5,
-      "mention_count_history": 1,
+      "mention_count_history": 0,
       "velocity_score": 100,
-      "search_gap_score": 63,
-      "source_diversity_score": 67,
-      "opportunity_score": 79,
-      "trend_note": "Recent mentions: 5; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://github.com/aidevs-pt/arrumo-video-editor",
-        "https://videogridai.video/",
-        "https://www.youtube.com/watch?v=cj9MZ3xItao",
-        "https://github.com/francozanardi/tscaps",
-        "https://localbakery.co"
+        "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+        "https://harnessboard.dev/",
+        "https://dial.rootatlas.dev/",
+        "https://gitdb.net",
+        "https://verygood.ventures/blog/building-with-an-agent-fleet/"
       ]
     },
     {
-      "term": "Open Source",
-      "slug": "open-source",
-      "first_seen": "2026-07-30",
+      "term": "AI I",
+      "slug": "ai-i",
+      "first_seen": "2026-06-10",
       "sources": [
-        "hackernews",
-        "rss"
+        "hackernews"
       ],
-      "mention_count_recent": 3,
+      "mention_count_recent": 5,
       "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 71,
-      "source_diversity_score": 67,
-      "opportunity_score": 78,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "velocity_score": 100,
+      "search_gap_score": 68,
+      "source_diversity_score": 33,
+      "opportunity_score": 74,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://github.com/aidevs-pt/arrumo-video-editor",
-        "https://www.autodidacts.io/open-source-local-ai-speech-to-speech-language-tutor/",
-        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        "https://turnshift.app/tools/team-calendar",
+        "https://alborzmail.com/",
+        "https://drawmeridiancharts.com/",
+        "https://github.com/Vycari/pepper-cli",
+        "https://sidequestpays.com/"
       ]
     },
     {
@@ -95,121 +156,61 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 12,
+      "mention_count_recent": 11,
       "mention_count_history": 0,
       "velocity_score": 100,
       "search_gap_score": 66,
       "source_diversity_score": 33,
       "opportunity_score": 73,
-      "trend_note": "Recent mentions: 12; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "trend_note": "Recent mentions: 11; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50713247",
-        "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
-        "https://agentlayover.io",
-        "https://mihaisplace.com/blog/your-ai-agent-has-the-keys-to-everything-now-what",
-        "https://github.com/francozanardi/tscaps"
+        "https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/",
+        "https://github.com/madelinecameron/constellation",
+        "https://github.com/baldersonjames6-lang/pqc-sweep",
+        "https://github.com/SuperMnr/agent-canary",
+        "https://view-chat.com/"
       ]
     },
     {
-      "term": "about AI",
-      "slug": "about-ai",
-      "first_seen": "2026-06-08",
+      "term": "Local AI",
+      "slug": "local-ai",
+      "first_seen": "2026-06-10",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 1,
+      "velocity_score": 75,
+      "search_gap_score": 73,
+      "source_diversity_score": 67,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/jnamaya/SAFi",
+        "https://compunity.ai/",
+        "https://www.manning.com/books/build-applications-with-local-ai-models-on-a-mac",
+        "https://huggingface.co/blog/webgpu-kernels"
+      ]
+    },
+    {
+      "term": "Open source AI",
+      "slug": "open-source-ai",
+      "first_seen": "2026-06-11",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 75,
+      "search_gap_score": 76,
       "source_diversity_score": 33,
       "opportunity_score": 73,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://noxterminal.app/",
-        "https://hotfemoid.substack.com/p/on-not-writing-about-ai-risk",
-        "https://news.ycombinator.com/item?id=50695529"
-      ]
-    },
-    {
-      "term": "AI tools",
-      "slug": "ai-tools",
-      "first_seen": "2026-08-16",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 5,
-      "mention_count_history": 0,
-      "velocity_score": 100,
-      "search_gap_score": 63,
-      "source_diversity_score": 33,
-      "opportunity_score": 72,
-      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://news.ycombinator.com/item?id=50712094",
-        "https://thegrayzone.com/2026/11/28/meta-tiktok-eu-sponsoring-ai-tools-to-detect-anti-israel-speech/",
-        "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-        "https://www.bbc.co.uk/news/live/cwy805dlpej8t",
-        "https://derivativepath.com/resources/insights/write-it-down-decision-records/"
-      ]
-    },
-    {
-      "term": "AI model",
-      "slug": "ai-model",
-      "first_seen": "2026-06-06",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 68,
-      "source_diversity_score": 33,
-      "opportunity_score": 70,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-        "https://pydantic.dev/models/",
-        "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
-      ]
-    },
-    {
-      "term": "AI found",
-      "slug": "ai-found",
-      "first_seen": "2026-07-13",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 63,
-      "source_diversity_score": 33,
-      "opportunity_score": 68,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/",
-        "https://humandex.ai/hn",
-        "https://aisciencetracker.org/"
-      ]
-    },
-    {
-      "term": "AI slop",
-      "slug": "ai-slop",
-      "first_seen": "2026-06-07",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 58,
-      "source_diversity_score": 33,
-      "opportunity_score": 66,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
-        "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-        "https://github.com/AntonioCardenas/unmistakable"
+        "https://github.com/hermoso-ai/hermoso",
+        "https://news.ycombinator.com/item?id=50728412",
+        "https://opensource.org/ai/open-source-ai-definition"
       ]
     },
     {
@@ -219,23 +220,66 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 3,
+      "mention_count_recent": 11,
       "mention_count_history": 0,
-      "velocity_score": 90,
+      "velocity_score": 100,
       "search_gap_score": 59,
       "source_diversity_score": 33,
-      "opportunity_score": 66,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 11; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50706346",
-        "https://www.usefolio.ai",
-        "https://news.ycombinator.com/item?id=50696959"
+        "https://github.com/UseKuriko/kuriko",
+        "https://news.ycombinator.com/item?id=50729939",
+        "https://github.com/sqwishai/ippon/",
+        "https://playglagol.tech/",
+        "https://news.ycombinator.com/item?id=50722240"
       ]
     },
     {
-      "term": "when AI",
-      "slug": "when-ai",
-      "first_seen": "2026-07-07",
+      "term": "AI slop",
+      "slug": "ai-slop",
+      "first_seen": "2026-06-07",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 58,
+      "source_diversity_score": 33,
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://advent-of-slop.quesma.com/",
+        "https://blog.est.im/2026/stderr-34",
+        "https://jamescosullivan.substack.com/p/human-slop-ai-slop",
+        "https://www.youtube.com/watch?v=ASPimIeI-_8"
+      ]
+    },
+    {
+      "term": "no AI",
+      "slug": "no-ai",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 69,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://bureauofseconds.com",
+        "https://news.ycombinator.com/item?id=50723971",
+        "https://github.com/stageproof/stageproof"
+      ]
+    },
+    {
+      "term": "AI So",
+      "slug": "ai-so",
+      "first_seen": "2026-12-02",
       "sources": [
         "hackernews"
       ],
@@ -245,31 +289,70 @@
       "search_gap_score": 50,
       "source_diversity_score": 33,
       "opportunity_score": 63,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50703985",
-        "https://news.ycombinator.com/item?id=50701847",
-        "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt"
+        "https://bureauofseconds.com",
+        "https://news.ycombinator.com/item?id=50729298",
+        "https://benchpoll.com/"
       ]
     },
     {
-      "term": "AI but",
-      "slug": "ai-but",
-      "first_seen": "2026-08-28",
+      "term": "Not Slop",
+      "slug": "not-slop",
+      "first_seen": "2026-12-02",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 42,
+      "search_gap_score": 50,
       "source_diversity_score": 33,
-      "opportunity_score": 59,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "opportunity_score": 63,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50706346",
-        "https://github.com/fballiano/drivecraft",
-        "https://news.ycombinator.com/item?id=50695592"
+        "https://discourse.haskell.org/t/well-typed-blog-not-slop-haskell-in-the-age-of-ai/15237",
+        "https://www.well-typed.com/blog/2026/12/haskell-vs-ai/"
+      ]
+    },
+    {
+      "term": "Siri AI Daily",
+      "slug": "siri-ai-daily",
+      "first_seen": "2026-12-02",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 50,
+      "source_diversity_score": 33,
+      "opportunity_score": 63,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+      "example_links": [
+        "https://nitter.cf/itspdfu/status/2126710709337948615",
+        "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+        "https://macdailynews.com/2026/12/01/apple-slashes-siri-ai-daily-limits-by-up-to-94-percent-in-ios-27-3-even-for-icloud-subscribers/"
+      ]
+    },
+    {
+      "term": "AI Daily",
+      "slug": "ai-daily",
+      "first_seen": "2026-12-02",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 50,
+      "source_diversity_score": 33,
+      "opportunity_score": 63,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+      "example_links": [
+        "https://nitter.cf/itspdfu/status/2126710709337948615",
+        "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+        "https://macdailynews.com/2026/12/01/apple-slashes-siri-ai-daily-limits-by-up-to-94-percent-in-ios-27-3-even-for-icloud-subscribers/"
       ]
     }
   ]

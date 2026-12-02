@@ -1,0 +1,20 @@
+{
+  "term": "AI So",
+  "slug": "ai-so",
+  "first_seen": "2026-12-02",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 50,
+  "source_diversity_score": 33,
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "example_links": [
+    "https://bureauofseconds.com",
+    "https://news.ycombinator.com/item?id=50729298",
+    "https://benchpoll.com/"
+  ]
+}
