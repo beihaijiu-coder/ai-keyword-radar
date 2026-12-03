@@ -2370,5 +2370,21 @@
   "ai bots wreak havoc": {
     "interest": 0,
     "checked_at": "2026-11-30T04:05:06.756086+00:00"
+  },
+  "open model": {
+    "interest": 50,
+    "checked_at": "2026-12-03T22:02:35.294426+00:00"
+  },
+  "sans ai": {
+    "interest": 7,
+    "checked_at": "2026-12-03T22:02:45.331272+00:00"
+  },
+  "ai agents work": {
+    "interest": 2,
+    "checked_at": "2026-12-03T22:02:55.313158+00:00"
+  },
+  "agents work": {
+    "interest": 4,
+    "checked_at": "2026-12-03T22:03:05.310246+00:00"
   }
 }

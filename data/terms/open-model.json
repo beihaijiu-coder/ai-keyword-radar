@@ -1,0 +1,22 @@
+{
+  "term": "open model",
+  "slug": "open-model",
+  "first_seen": "2026-12-03",
+  "sources": [
+    "hackernews",
+    "rss"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 1,
+  "velocity_score": 75,
+  "search_gap_score": 50,
+  "source_diversity_score": 67,
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "example_links": [
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+    "https://huggingface.co/blog/reflection-beam"
+  ]
+}
