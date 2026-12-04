@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 6,
+  "mention_count_recent": 8,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 68,
   "source_diversity_score": 33,
   "opportunity_score": 74,
-  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84",
-    "https://thenewstack.io/can-you-trust-an-ai-model/",
-    "https://verisky.app/sail/",
-    "https://news.ycombinator.com/item?id=50741351",
-    "https://aws.amazon.com/products/ergo/"
+    "https://inferencejungle.com/",
+    "https://aimodelcalendar.com/",
+    "https://gestalt.stream/d",
+    "https://jspann.me/projects/words/",
+    "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84"
   ]
 }
