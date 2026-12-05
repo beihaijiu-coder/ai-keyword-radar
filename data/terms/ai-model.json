@@ -3,20 +3,21 @@
   "slug": "ai-model",
   "first_seen": "2026-06-06",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
-  "mention_count_recent": 8,
+  "mention_count_recent": 7,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 68,
-  "source_diversity_score": 33,
-  "opportunity_score": 74,
-  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "source_diversity_score": 67,
+  "opportunity_score": 81,
+  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://www.qurren.com/reports/ai-companies-ship-retired-models",
     "https://inferencejungle.com/",
     "https://aimodelcalendar.com/",
     "https://gestalt.stream/d",
-    "https://jspann.me/projects/words/",
-    "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84"
+    "https://jspann.me/projects/words/"
   ]
 }

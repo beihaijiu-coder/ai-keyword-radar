@@ -2386,5 +2386,9 @@
   "agents work": {
     "interest": 4,
     "checked_at": "2026-12-03T22:03:05.310246+00:00"
+  },
+  "ai toys": {
+    "interest": 18,
+    "checked_at": "2026-12-05T04:10:57.077005+00:00"
   }
 }
