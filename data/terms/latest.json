@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:10:50.610945+00:00",
+  "updated_at": "2026-12-06T03:46:28.676384+00:00",
   "terms": [
     {
       "term": "HN AI",
@@ -8,82 +8,18 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 5,
+      "mention_count_recent": 4,
       "mention_count_history": 0,
       "velocity_score": 100,
       "search_gap_score": 100,
       "source_diversity_score": 33,
       "opportunity_score": 87,
-      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
-      "example_links": [
-        "https://offlaneai.com/",
-        "https://ai.bl0ggers.com",
-        "https://aimodelcalendar.com/",
-        "https://mostlovedproduct.com/",
-        "https://www.easytomato.com/ai-map"
-      ]
-    },
-    {
-      "term": "Hi HN",
-      "slug": "hi-hn",
-      "first_seen": "2026-06-09",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 7,
-      "mention_count_history": 0,
-      "velocity_score": 100,
-      "search_gap_score": 99,
-      "source_diversity_score": 33,
-      "opportunity_score": 86,
-      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is still low, so the content window looks open.",
-      "example_links": [
-        "https://offlaneai.com/",
-        "https://github.com/aniket-ray/ccbuild",
-        "https://news.ycombinator.com/item?id=50762807",
-        "https://directory.tweet-brain.com",
-        "https://www.padar.ai/"
-      ]
-    },
-    {
-      "term": "Show HN AI",
-      "slug": "show-hn-ai",
-      "first_seen": "2026-06-09",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 4,
-      "mention_count_history": 0,
-      "velocity_score": 100,
-      "search_gap_score": 99,
-      "source_diversity_score": 33,
-      "opportunity_score": 86,
       "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
+        "https://www.ugcreactionvideos.com/",
+        "https://news.ycombinator.com/item?id=50775759",
         "https://offlaneai.com/",
-        "https://ai.bl0ggers.com",
-        "https://aimodelcalendar.com/",
-        "https://www.easytomato.com/ai-map"
-      ]
-    },
-    {
-      "term": "Tell HN",
-      "slug": "tell-hn",
-      "first_seen": "2026-06-08",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 100,
-      "source_diversity_score": 33,
-      "opportunity_score": 83,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
-      "example_links": [
-        "https://news.ycombinator.com/item?id=50759127",
-        "https://news.ycombinator.com/item?id=50757067",
-        "https://news.ycombinator.com/item?id=50756320"
+        "https://ai.bl0ggers.com"
       ]
     },
     {
@@ -93,61 +29,58 @@
       "sources": [
         "hackernews"
       ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 86,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://github.com/allenjoseph05/pithio",
+        "https://uikits.tech",
+        "https://vektormemory.com/blog/ai-coding-agents-2027",
+        "https://github.com/erkamyaman/rust-anything"
+      ]
+    },
+    {
+      "term": "Show HN AI",
+      "slug": "show-hn-ai",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 98,
+      "search_gap_score": 99,
       "source_diversity_score": 33,
       "opportunity_score": 82,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://vektormemory.com/blog/ai-coding-agents-2027",
-        "https://github.com/erkamyaman/rust-anything",
-        "https://lumiomac.com/"
+        "https://www.ugcreactionvideos.com/",
+        "https://offlaneai.com/",
+        "https://ai.bl0ggers.com"
       ]
     },
     {
-      "term": "AI model",
-      "slug": "ai-model",
-      "first_seen": "2026-06-06",
+      "term": "Hi HN",
+      "slug": "hi-hn",
+      "first_seen": "2026-06-09",
       "sources": [
-        "hackernews",
-        "rss"
-      ],
-      "mention_count_recent": 7,
-      "mention_count_history": 0,
-      "velocity_score": 100,
-      "search_gap_score": 68,
-      "source_diversity_score": 67,
-      "opportunity_score": 81,
-      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.qurren.com/reports/ai-companies-ship-retired-models",
-        "https://inferencejungle.com/",
-        "https://aimodelcalendar.com/",
-        "https://gestalt.stream/d",
-        "https://jspann.me/projects/words/"
-      ]
-    },
-    {
-      "term": "AI news",
-      "slug": "ai-news",
-      "first_seen": "2026-06-11",
-      "sources": [
-        "hackernews",
-        "rss"
+        "hackernews"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 73,
-      "source_diversity_score": 67,
-      "opportunity_score": 79,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "search_gap_score": 99,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://ai.bl0ggers.com",
-        "https://hypeorslop.com/",
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        "https://offlaneai.com/",
+        "https://github.com/aniket-ray/ccbuild",
+        "https://news.ycombinator.com/item?id=50762807"
       ]
     },
     {
@@ -157,39 +90,19 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 7,
+      "mention_count_recent": 5,
       "mention_count_history": 0,
       "velocity_score": 100,
       "search_gap_score": 70,
       "source_diversity_score": 33,
       "opportunity_score": 75,
-      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
+        "https://github.com/allenjoseph05/pithio",
+        "https://uikits.tech",
         "https://vektormemory.com/blog/ai-coding-agents-2027",
         "https://github.com/erkamyaman/rust-anything",
-        "https://www.qurren.com/reports/ai-companies-ship-retired-models",
-        "https://turaen.com/",
-        "https://aitakemymoney.vercel.app"
-      ]
-    },
-    {
-      "term": "AI toys",
-      "slug": "ai-toys",
-      "first_seen": "2026-12-05",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 82,
-      "source_diversity_score": 33,
-      "opportunity_score": 75,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
-      "example_links": [
-        "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
-        "https://www.youtube.com/shorts/3qkTC-05PnQ",
-        "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        "https://www.qurren.com/reports/ai-companies-ship-retired-models"
       ]
     },
     {
@@ -199,44 +112,24 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 6,
+      "mention_count_recent": 5,
       "mention_count_history": 0,
       "velocity_score": 100,
       "search_gap_score": 66,
       "source_diversity_score": 33,
       "opportunity_score": 73,
-      "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
+        "https://github.com/naorlov/status-pane",
+        "https://meetwing.app/",
         "https://www.attentionagi.com/text",
         "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-        "https://github.com/taylorancapital/nothing-threw",
-        "https://www.parseable.com/blog/total-tokens-to-root-cause",
-        "https://www.pedbench.com"
+        "https://github.com/taylorancapital/nothing-threw"
       ]
     },
     {
-      "term": "AI chip",
-      "slug": "ai-chip",
-      "first_seen": "2026-06-22",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 72,
-      "source_diversity_score": 33,
-      "opportunity_score": 71,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.scribd.com/document/1104073539/jensenhuangtranscript-pdf",
-        "https://asiaai.fyi/nvidia-acknowledges-ai-chip-smuggling-china/",
-        "https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip"
-      ]
-    },
-    {
-      "term": "AI development",
-      "slug": "ai-development",
+      "term": "coding agent",
+      "slug": "coding-agent",
       "first_seen": "2026-06-06",
       "sources": [
         "hackernews"
@@ -244,20 +137,61 @@
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 68,
+      "search_gap_score": 76,
       "source_diversity_score": 33,
-      "opportunity_score": 70,
+      "opportunity_score": 73,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
-        "https://news.ycombinator.com/item?id=50755159",
-        "https://github.com/dominikbraun/openlune"
+        "https://github.com/naorlov/status-pane",
+        "https://mistral.ai/products/vibe/",
+        "https://www.withbeaker.ai/blog/comparing-reflection-agents"
       ]
     },
     {
-      "term": "AI tools",
-      "slug": "ai-tools",
-      "first_seen": "2026-08-16",
+      "term": "AI era",
+      "slug": "ai-era",
+      "first_seen": "2026-06-12",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 71,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/eranif/kennel",
+        "https://superdurable.io/",
+        "https://cacm.acm.org/blogcacm/software-gardening-in-the-ai-era/"
+      ]
+    },
+    {
+      "term": "Claude Code",
+      "slug": "claude-code",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 59,
+      "source_diversity_score": 33,
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/allenjoseph05/pithio",
+        "https://github.com/bluelikeness/roundtable-agent",
+        "https://ekamyth.ai/blog/claude-code-on-swe-bench-with-agent-os",
+        "https://orchestrahq.app/wrapped"
+      ]
+    },
+    {
+      "term": "AI data",
+      "slug": "ai-data",
+      "first_seen": "2026-06-06",
       "sources": [
         "hackernews"
       ],
@@ -269,9 +203,49 @@
       "opportunity_score": 68,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://offlaneai.com/",
-        "https://joinme.games",
-        "https://looz.togoder.click/map.html"
+        "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+        "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+        "https://www.ibtimes.sg/5-year-old-cant-sleep-microsofts-ai-data-center-runs-24-7-families-sue-over-noise-vibrations-97039"
+      ]
+    },
+    {
+      "term": "used AI",
+      "slug": "used-ai",
+      "first_seen": "2026-06-12",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 59,
+      "source_diversity_score": 33,
+      "opportunity_score": 66,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+        "https://twitter.com/jackyuan35/status/2128994871952462199",
+        "https://joinme.games"
+      ]
+    },
+    {
+      "term": "free AI",
+      "slug": "free-ai",
+      "first_seen": "2026-07-11",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 54,
+      "source_diversity_score": 33,
+      "opportunity_score": 64,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.aiuniverse.app",
+        "https://github.com/akadeepesh/contextzip",
+        "https://www.quotelinks.com/screener.html"
       ]
     }
   ]

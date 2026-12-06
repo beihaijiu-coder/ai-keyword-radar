@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 7,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
   "opportunity_score": 75,
-  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/allenjoseph05/pithio",
+    "https://uikits.tech",
     "https://vektormemory.com/blog/ai-coding-agents-2027",
     "https://github.com/erkamyaman/rust-anything",
-    "https://www.qurren.com/reports/ai-companies-ship-retired-models",
-    "https://turaen.com/",
-    "https://aitakemymoney.vercel.app"
+    "https://www.qurren.com/reports/ai-companies-ship-retired-models"
   ]
 }

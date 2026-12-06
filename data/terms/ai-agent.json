@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 6,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/naorlov/status-pane",
+    "https://meetwing.app/",
     "https://www.attentionagi.com/text",
     "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
-    "https://github.com/taylorancapital/nothing-threw",
-    "https://www.parseable.com/blog/total-tokens-to-root-cause",
-    "https://www.pedbench.com"
+    "https://github.com/taylorancapital/nothing-threw"
   ]
 }
