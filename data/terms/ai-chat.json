@@ -1,5 +1,5 @@
 {
-  "term": "AI Chat",
+  "term": "AI chat",
   "slug": "ai-chat",
   "first_seen": "2026-06-13",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 62,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://nuv1.com/",
-    "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
-    "https://makeprog.com/Products/VirtualProg/help/quanta.html"
+    "https://useland.space",
+    "https://news.ycombinator.com/item?id=50784844",
+    "https://github.com/akadeepesh/contextzip"
   ]
 }
