@@ -1,0 +1,20 @@
+{
+  "term": "App Store",
+  "slug": "app-store",
+  "first_seen": "2026-12-08",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 28,
+  "source_diversity_score": 33,
+  "opportunity_score": 54,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "example_links": [
+    "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+    "https://memorooms.app",
+    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  ]
+}

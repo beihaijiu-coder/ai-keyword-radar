@@ -1,0 +1,151 @@
+{
+  "updated_at": "2026-12-08T08:05:13.928295+00:00",
+  "terms": [
+    {
+      "term": "AI coding agents",
+      "slug": "ai-coding-agents",
+      "first_seen": "2026-08-28",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 86,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://github.com/dhanushkumarsivaji/kerf-cli",
+        "https://github.com/ccalabro/readyrepo",
+        "https://github.com/Yazeedx0/qa-superteam",
+        "https://github.com/chafian/splitnest"
+      ]
+    },
+    {
+      "term": "AI coding",
+      "slug": "ai-coding",
+      "first_seen": "2026-08-27",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 7,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/dhanushkumarsivaji/kerf-cli",
+        "https://vssinghh.github.io/leaktap/ai-coding-tools-disk-audit.html",
+        "https://checkmatedetective.com/",
+        "https://github.com/ccalabro/readyrepo",
+        "https://github.com/Yazeedx0/qa-superteam"
+      ]
+    },
+    {
+      "term": "AI agent",
+      "slug": "ai-agent",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 7,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+        "https://github.com/stefanozampieri/usb-terminal-mcp",
+        "https://twitter.com/GoogleCloudTech/status/2129999268446400616",
+        "https://squint.to",
+        "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      ]
+    },
+    {
+      "term": "what AI",
+      "slug": "what-ai",
+      "first_seen": "2026-06-19",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50798793",
+        "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "https://trybotzero.com/bot-bill-check",
+        "https://www.youtube.com/watch?v=vD7fLhkU0lc"
+      ]
+    },
+    {
+      "term": "AI make",
+      "slug": "ai-make",
+      "first_seen": "2026-07-11",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 49,
+      "source_diversity_score": 33,
+      "opportunity_score": 62,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
+        "https://fantastic-ml.com/",
+        "https://thefuturehunter.substack.com/p/dont-let-ai-make-you-less-hungry-for-the-world"
+      ]
+    },
+    {
+      "term": "Google AI",
+      "slug": "google-ai",
+      "first_seen": "2026-07-24",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 42,
+      "source_diversity_score": 33,
+      "opportunity_score": 59,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://drone.42loop.com/",
+        "https://www.dergal.co.uk/googsrc-ai-uk-google-ai-mode-tracking",
+        "https://www.reddit.com/r/GoogleColab/comments/1y86fb7/even_l4_is_unavailable/"
+      ]
+    },
+    {
+      "term": "App Store",
+      "slug": "app-store",
+      "first_seen": "2026-12-08",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 28,
+      "source_diversity_score": 33,
+      "opportunity_score": 54,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://prathamesh.dev/2026/12/07/idea-to-app-store-with-an-ai-agent/",
+        "https://memorooms.app",
+        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      ]
+    }
+  ]
+}

@@ -5,16 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 7,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
-  "opportunity_score": 71,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 75,
+  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
-    "https://github.com/allenjoseph05/pithio",
-    "https://uikits.tech"
+    "https://github.com/dhanushkumarsivaji/kerf-cli",
+    "https://vssinghh.github.io/leaktap/ai-coding-tools-disk-audit.html",
+    "https://checkmatedetective.com/",
+    "https://github.com/ccalabro/readyrepo",
+    "https://github.com/Yazeedx0/qa-superteam"
   ]
 }
