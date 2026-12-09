@@ -13,8 +13,8 @@
   "opportunity_score": 67,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://squidmaps.io/",
-    "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
-    "https://heyatom.ai/"
+    "https://arxiv.org/abs/2612.08470",
+    "https://github.com/ns2switch/irmind",
+    "https://github.com/MartinZ17/governance-kit"
   ]
 }

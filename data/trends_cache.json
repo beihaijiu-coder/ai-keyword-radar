@@ -2394,5 +2394,17 @@
   "app store": {
     "interest": 72,
     "checked_at": "2026-12-08T08:05:30.149217+00:00"
+  },
+  "nano banana": {
+    "interest": 14,
+    "checked_at": "2026-12-09T07:34:43.854647+00:00"
+  },
+  "ai more": {
+    "interest": 39,
+    "checked_at": "2026-12-09T07:34:53.814303+00:00"
+  },
+  "muse ember": {
+    "interest": 4,
+    "checked_at": "2026-12-09T07:35:03.845261+00:00"
   }
 }

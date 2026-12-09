@@ -1,5 +1,5 @@
 {
-  "term": "AI chatbots",
+  "term": "AI Chatbots",
   "slug": "ai-chatbots",
   "first_seen": "2026-06-25",
   "sources": [
@@ -13,8 +13,7 @@
   "opportunity_score": 72,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://science.ku.dk/english/press/news/2026/ai-chatbots-give-us-a-narrow-slice-of-knowledge-researchers-warn-of-knowledge-collapse/",
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/uk-government-tells-staff-to-stop-thanking-ai-chatbots-draft-guidance-pushes-lightweight-models-and-shorter-prompts-to-cut-environmental-impact",
-    "https://www.politico.com/news/magazine/2026/09/25/midterms-partisan-ai-chatbots-01092138"
+    "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+    "https://news.ycombinator.com/item?id=50812892"
   ]
 }
