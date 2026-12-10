@@ -1,32 +1,50 @@
 {
-  "updated_at": "2026-12-09T07:34:37.512881+00:00",
+  "updated_at": "2026-12-10T11:10:44.563535+00:00",
   "terms": [
     {
-      "term": "AI coding agents",
-      "slug": "ai-coding-agents",
-      "first_seen": "2026-08-28",
+      "term": "Hi HN",
+      "slug": "hi-hn",
+      "first_seen": "2026-06-09",
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 5,
+      "mention_count_recent": 6,
       "mention_count_history": 0,
       "velocity_score": 100,
-      "search_gap_score": 98,
+      "search_gap_score": 99,
       "source_diversity_score": 33,
       "opportunity_score": 86,
-      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://github.com/andypitcher/ponytail-sec",
-        "https://comemor.tech/",
-        "https://ringleader.dev/blog/introducing-ringleader/",
-        "https://github.com/Cliping2077/somnia",
-        "https://github.com/dhanushkumarsivaji/kerf-cli"
+        "https://github.com/evergreen-it-dev/folio",
+        "https://earthskip.com/?place=starbase&trace=hn",
+        "https://extry.ai",
+        "https://nik-idc.github.io/tabui/demo",
+        "https://thestickerkitchen.com"
       ]
     },
     {
-      "term": "Nano Banana",
-      "slug": "nano-banana",
-      "first_seen": "2026-12-09",
+      "term": "Cheap Chinese Models",
+      "slug": "cheap-chinese-models",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+      ]
+    },
+    {
+      "term": "Google AI Ultra",
+      "slug": "google-ai-ultra",
+      "first_seen": "2026-12-10",
       "sources": [
         "hackernews",
         "rss"
@@ -34,34 +52,137 @@
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 86,
+      "search_gap_score": 81,
       "source_diversity_score": 67,
-      "opportunity_score": 84,
+      "opportunity_score": 82,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
       ]
     },
     {
-      "term": "Muse Ember",
-      "slug": "muse-ember",
-      "first_seen": "2026-12-09",
+      "term": "AI coding agents",
+      "slug": "ai-coding-agents",
+      "first_seen": "2026-08-28",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 96,
+      "search_gap_score": 98,
       "source_diversity_score": 33,
-      "opportunity_score": 81,
+      "opportunity_score": 82,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
       "example_links": [
-        "https://artificialanalysis.ai/models/muse-ember-1-1",
-        "https://dev.meta.ai/models/muse-ember",
-        "https://research.meta.ai/blog/muse-ember-1-1"
+        "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+        "https://github.com/LIT-Protocol/boxcop",
+        "https://mogmux.pdl.wtf/"
+      ]
+    },
+    {
+      "term": "AI model",
+      "slug": "ai-model",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 6,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 68,
+      "source_diversity_score": 67,
+      "opportunity_score": 81,
+      "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+        "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+        "https://extry.ai",
+        "https://github.com/gurov/brevier",
+        "https://www.nerfcheck.com/"
+      ]
+    },
+    {
+      "term": "AI assistant",
+      "slug": "ai-assistant",
+      "first_seen": "2026-06-16",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 62,
+      "source_diversity_score": 67,
+      "opportunity_score": 78,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://kafelingo.com/?lang=all&utm_source=hn&code=HN",
+        "https://askfirefighter.com",
+        "https://www.onbox.ing/en",
+        "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+      ]
+    },
+    {
+      "term": "Mass Shift",
+      "slug": "mass-shift",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 87,
+      "source_diversity_score": 33,
+      "opportunity_score": 77,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b"
+      ]
+    },
+    {
+      "term": "local AI",
+      "slug": "local-ai",
+      "first_seen": "2026-06-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 73,
+      "source_diversity_score": 33,
+      "opportunity_score": 76,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+        "https://news.ycombinator.com/item?id=50827106",
+        "https://serendipity35.net/index.php?/archives/3955-THSC-Building-a-Local-AI-Infrastructure.html",
+        "https://greencube.app/local-ai-index"
+      ]
+    },
+    {
+      "term": "what happens when AI",
+      "slug": "what-happens-when-ai",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 83,
+      "source_diversity_score": 33,
+      "opportunity_score": 76,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
+        "https://michaelfkane.com/products/after-moses-e-book",
+        "https://github.com/anthropics/multi-agent-political-economy"
       ]
     },
     {
@@ -71,19 +192,82 @@
       "sources": [
         "hackernews"
       ],
-      "mention_count_recent": 9,
+      "mention_count_recent": 8,
       "mention_count_history": 0,
       "velocity_score": 100,
       "search_gap_score": 70,
       "source_diversity_score": 33,
       "opportunity_score": 75,
-      "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://github.com/andypitcher/ponytail-sec",
-        "https://news.ycombinator.com/item?id=50819341",
-        "https://comemor.tech/",
-        "https://www.jereme.net/writings/harness-engineering-patterns",
-        "https://ringleader.dev/blog/introducing-ringleader/"
+        "https://github.com/wffy83/Rndroid",
+        "https://github.com/zf0x00/one-memory",
+        "https://news.ycombinator.com/item?id=50833546",
+        "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+        "https://github.com/LIT-Protocol/boxcop"
+      ]
+    },
+    {
+      "term": "AI Era",
+      "slug": "ai-era",
+      "first_seen": "2026-06-12",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 5,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://arquivolivre.com.br/how-to-become-a-valuable-developer-in-the-ai-era-e8ff0b317d1d",
+        "https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/",
+        "https://design.google/library/google-ai-era-visual-identity",
+        "https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape",
+        "https://donatomolino.it/blog/en/taste-vision-agency-judgement/"
+      ]
+    },
+    {
+      "term": "AI search",
+      "slug": "ai-search",
+      "first_seen": "2026-06-27",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 64,
+      "source_diversity_score": 67,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "https://vsrank.net/en/blog/ai-citations-bulgarian-vs-english/",
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+      ]
+    },
+    {
+      "term": "AI Ultra",
+      "slug": "ai-ultra",
+      "first_seen": "2026-12-10",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 62,
+      "source_diversity_score": 67,
+      "opportunity_score": 74,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
       ]
     },
     {
@@ -101,91 +285,32 @@
       "opportunity_score": 73,
       "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://hermesagent.com",
-        "https://github.com/hubnx/agent",
-        "https://github.com/giltotherescue/slashbooks",
-        "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
-        "https://agentempires.org/"
+        "https://github.com/evergreen-it-dev/folio",
+        "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+        "https://github.com/standardapplied/helios-benchmark",
+        "https://nixieterminal.com",
+        "https://agentique.ch/blog/how-to-cut-ai-agent-costs-without-switching-models/"
       ]
     },
     {
-      "term": "open source AI",
-      "slug": "open-source-ai",
-      "first_seen": "2026-06-11",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 76,
-      "source_diversity_score": 33,
-      "opportunity_score": 73,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://news.ycombinator.com/item?id=50809930",
-        "https://mirantis.github.io/prism/",
-        "https://governance.bhanuj.ai"
-      ]
-    },
-    {
-      "term": "AI tools",
-      "slug": "ai-tools",
-      "first_seen": "2026-08-16",
+      "term": "AI companies",
+      "slug": "ai-companies",
+      "first_seen": "2026-06-06",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 4,
       "mention_count_history": 0,
       "velocity_score": 100,
-      "search_gap_score": 63,
+      "search_gap_score": 62,
       "source_diversity_score": 33,
-      "opportunity_score": 72,
+      "opportunity_score": 71,
       "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50814983",
-        "https://romanzdk.github.io/my-ai-stack/",
-        "https://news.ycombinator.com/item?id=50805617",
-        "https://mysamureye.com/vibe-coded-breaches/"
-      ]
-    },
-    {
-      "term": "AI chips",
-      "slug": "ai-chips",
-      "first_seen": "2026-10-04",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 74,
-      "source_diversity_score": 33,
-      "opportunity_score": 72,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.rockymounttelegram.com/news/national/ap-news-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260ba.html",
-        "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
-        "https://www.gadgetreview.com/putin-allegedly-purchased-104m-in-nvidia-ai-chips-through-secret-dealings-as-u-s-probes-china"
-      ]
-    },
-    {
-      "term": "AI Chatbots",
-      "slug": "ai-chatbots",
-      "first_seen": "2026-06-25",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 74,
-      "source_diversity_score": 33,
-      "opportunity_score": 72,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
-        "https://news.ycombinator.com/item?id=50812892"
+        "https://news.ycombinator.com/item?id=50833546",
+        "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+        "https://microblog.cr.yp.to/1796757181/index.html",
+        "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175"
       ]
     },
     {
@@ -203,32 +328,32 @@
       "opportunity_score": 70,
       "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://comemor.tech/",
-        "https://github.com/riseandignite/minimail",
-        "https://github.com/nisarg1212/StackX",
-        "https://github.com/dhanushkumarsivaji/kerf-cli"
+        "https://github.com/evergreen-it-dev/folio",
+        "https://github.com/gurov/brevier",
+        "https://github.com/mroops0111/openapi-mcp-gateway",
+        "https://www.onbox.ing/en"
       ]
     },
     {
-      "term": "says AI",
-      "slug": "says-ai",
-      "first_seen": "2026-07-10",
+      "term": "Agentic AI",
+      "slug": "agentic-ai",
+      "first_seen": "2026-06-06",
       "sources": [
-        "hackernews"
+        "hackernews",
+        "rss"
       ],
-      "mention_count_recent": 5,
-      "mention_count_history": 0,
-      "velocity_score": 100,
-      "search_gap_score": 56,
-      "source_diversity_score": 33,
-      "opportunity_score": 69,
-      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "mention_count_recent": 3,
+      "mention_count_history": 1,
+      "velocity_score": 75,
+      "search_gap_score": 61,
+      "source_diversity_score": 67,
+      "opportunity_score": 68,
+      "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-        "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-        "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-        "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        "https://github.com/pahal-desai/BrowserEngineExperiment",
+        "https://avetrion.com/",
+        "https://isc.sans.edu/diary/33582",
+        "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic"
       ]
     },
     {
@@ -246,15 +371,15 @@
       "opportunity_score": 68,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
-        "https://twitter.com/vinvan/status/2130132536093290860",
-        "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats"
+        "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+        "https://www.raceai.tech/",
+        "https://news.ycombinator.com/item?id=50823118"
       ]
     },
     {
-      "term": "AI bots",
-      "slug": "ai-bots",
-      "first_seen": "2026-10-03",
+      "term": "AI data",
+      "slug": "ai-data",
+      "first_seen": "2026-06-06",
       "sources": [
         "hackernews"
       ],
@@ -266,151 +391,92 @@
       "opportunity_score": 68,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://flyrun.aethersummon.com/",
-        "https://andrewpwheeler.com/2026/12/08/helping-the-ai-bots-build-you-an-app/",
-        "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp/"
+        "https://news.ycombinator.com/item?id=50833546",
+        "https://www.bbc.com/news/articles/cqzjr2720zr8o",
+        "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions"
       ]
     },
     {
-      "term": "AI more",
-      "slug": "ai-more",
-      "first_seen": "2026-12-09",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 61,
-      "source_diversity_score": 33,
-      "opportunity_score": 67,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-        "https://hideandseek.bot/",
-        "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324"
-      ]
-    },
-    {
-      "term": "AI companies",
-      "slug": "ai-companies",
-      "first_seen": "2026-06-06",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 62,
-      "source_diversity_score": 33,
-      "opportunity_score": 67,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-        "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-        "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175"
-      ]
-    },
-    {
-      "term": "AI assistant",
-      "slug": "ai-assistant",
-      "first_seen": "2026-06-16",
-      "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 62,
-      "source_diversity_score": 33,
-      "opportunity_score": 67,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://arxiv.org/abs/2612.08470",
-        "https://github.com/ns2switch/irmind",
-        "https://github.com/MartinZ17/governance-kit"
-      ]
-    },
-    {
-      "term": "AI has",
-      "slug": "ai-has",
-      "first_seen": "2026-06-09",
+      "term": "when AI",
+      "slug": "when-ai",
+      "first_seen": "2026-07-07",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 5,
       "mention_count_history": 0,
       "velocity_score": 100,
-      "search_gap_score": 46,
+      "search_gap_score": 50,
       "source_diversity_score": 33,
-      "opportunity_score": 65,
-      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "opportunity_score": 67,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
       "example_links": [
-        "https://www.youtube.com/watch?v=TtOoLanFzGw",
-        "https://news.ycombinator.com/item?id=50812892",
-        "https://news.ycombinator.com/item?id=50810446",
-        "https://news.ycombinator.com/item?id=50808884",
-        "https://news.ycombinator.com/item?id=50805617"
+        "https://twitter.com/esrtweet/status/2130671354143822148",
+        "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
+        "https://michaelfkane.com/products/after-moses-e-book",
+        "https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt",
+        "https://github.com/anthropics/multi-agent-political-economy"
       ]
     },
     {
-      "term": "agents I",
-      "slug": "agents-i",
-      "first_seen": "2026-07-14",
+      "term": "AI use",
+      "slug": "ai-use",
+      "first_seen": "2026-07-04",
       "sources": [
-        "hackernews"
-      ],
-      "mention_count_recent": 3,
-      "mention_count_history": 0,
-      "velocity_score": 90,
-      "search_gap_score": 54,
-      "source_diversity_score": 33,
-      "opportunity_score": 64,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
-      "example_links": [
-        "https://news.ycombinator.com/item?id=50814411",
-        "https://github.com/riseandignite/minimail",
-        "https://github.com/furkan/dockerlings"
-      ]
-    },
-    {
-      "term": "I use AI",
-      "slug": "i-use-ai",
-      "first_seen": "2026-10-10",
-      "sources": [
-        "hackernews"
+        "hackernews",
+        "rss"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
       "search_gap_score": 45,
-      "source_diversity_score": 33,
-      "opportunity_score": 61,
+      "source_diversity_score": 67,
+      "opportunity_score": 67,
       "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
       "example_links": [
-        "https://news.ycombinator.com/item?id=50814983",
-        "https://hideandseek.bot/",
-        "https://news.ycombinator.com/item?id=50808488"
+        "https://news.ycombinator.com/item?id=50831570",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
       ]
     },
     {
-      "term": "Why AI",
-      "slug": "why-ai",
-      "first_seen": "2026-06-14",
+      "term": "Google AI",
+      "slug": "google-ai",
+      "first_seen": "2026-07-24",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 42,
+      "source_diversity_score": 67,
+      "opportunity_score": 66,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+      ]
+    },
+    {
+      "term": "happens when AI",
+      "slug": "happens-when-ai",
+      "first_seen": "2026-12-10",
       "sources": [
         "hackernews"
       ],
       "mention_count_recent": 3,
       "mention_count_history": 0,
       "velocity_score": 90,
-      "search_gap_score": 42,
+      "search_gap_score": 50,
       "source_diversity_score": 33,
-      "opportunity_score": 59,
-      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "opportunity_score": 63,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
       "example_links": [
-        "https://www.youtube.com/watch?v=TtOoLanFzGw",
-        "https://hideandseek.bot/",
-        "https://emeraldbook.org/news/dec-0526-2/"
+        "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
+        "https://michaelfkane.com/products/after-moses-e-book",
+        "https://github.com/anthropics/multi-agent-political-economy"
       ]
     }
   ]

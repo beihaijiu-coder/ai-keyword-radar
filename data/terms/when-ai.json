@@ -5,16 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 50,
   "source_diversity_score": 33,
-  "opportunity_score": 63,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 67,
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.youtube.com/watch?v=P4FNZNYs4v0",
-    "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
-    "https://www.boorix.com/research/agi-timelines/"
+    "https://twitter.com/esrtweet/status/2130671354143822148",
+    "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
+    "https://michaelfkane.com/products/after-moses-e-book",
+    "https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt",
+    "https://github.com/anthropics/multi-agent-political-economy"
   ]
 }

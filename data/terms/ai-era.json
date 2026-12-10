@@ -1,20 +1,22 @@
 {
-  "term": "AI era",
+  "term": "AI Era",
   "slug": "ai-era",
   "first_seen": "2026-06-12",
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
-  "opportunity_score": 71,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 75,
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/eranif/kennel",
-    "https://superdurable.io/",
-    "https://cacm.acm.org/blogcacm/software-gardening-in-the-ai-era/"
+    "https://arquivolivre.com.br/how-to-become-a-valuable-developer-in-the-ai-era-e8ff0b317d1d",
+    "https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/",
+    "https://design.google/library/google-ai-era-visual-identity",
+    "https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape",
+    "https://donatomolino.it/blog/en/taste-vision-agency-judgement/"
   ]
 }

@@ -2406,5 +2406,25 @@
   "muse ember": {
     "interest": 4,
     "checked_at": "2026-12-09T07:35:03.845261+00:00"
+  },
+  "google ai ultra": {
+    "interest": 19,
+    "checked_at": "2026-12-10T11:11:00.066304+00:00"
+  },
+  "ai ultra": {
+    "interest": 38,
+    "checked_at": "2026-12-10T11:11:10.128774+00:00"
+  },
+  "mass shift": {
+    "interest": 13,
+    "checked_at": "2026-12-10T11:11:20.048533+00:00"
+  },
+  "cheap chinese models": {
+    "interest": 0,
+    "checked_at": "2026-12-10T11:11:29.816001+00:00"
+  },
+  "what happens when ai": {
+    "interest": 17,
+    "checked_at": "2026-12-10T11:11:39.947093+00:00"
   }
 }

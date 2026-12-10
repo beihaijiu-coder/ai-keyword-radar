@@ -5,16 +5,17 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 73,
   "source_diversity_score": 33,
-  "opportunity_score": 72,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 76,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.phoronix.com/news/GNOME-Moose-1.0",
-    "https://news.ycombinator.com/item?id=50783500",
-    "https://localusecases.com/"
+    "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+    "https://news.ycombinator.com/item?id=50827106",
+    "https://serendipity35.net/index.php?/archives/3955-THSC-Building-a-Local-AI-Infrastructure.html",
+    "https://greencube.app/local-ai-index"
   ]
 }

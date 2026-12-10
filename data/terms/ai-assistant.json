@@ -3,18 +3,20 @@
   "slug": "ai-assistant",
   "first_seen": "2026-06-16",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 62,
-  "source_diversity_score": 33,
-  "opportunity_score": 67,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "source_diversity_score": 67,
+  "opportunity_score": 78,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://arxiv.org/abs/2612.08470",
-    "https://github.com/ns2switch/irmind",
-    "https://github.com/MartinZ17/governance-kit"
+    "https://kafelingo.com/?lang=all&utm_source=hn&code=HN",
+    "https://askfirefighter.com",
+    "https://www.onbox.ing/en",
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
   ]
 }

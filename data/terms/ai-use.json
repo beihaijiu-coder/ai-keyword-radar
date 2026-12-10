@@ -7,16 +7,15 @@
     "rss"
   ],
   "mention_count_recent": 3,
-  "mention_count_history": 1,
-  "velocity_score": 75,
+  "mention_count_history": 0,
+  "velocity_score": 90,
   "search_gap_score": 45,
   "source_diversity_score": 67,
-  "opportunity_score": 61,
-  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 67,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://www.ft.com/content/e6b8fd40-ef92-46e8-aeaf-f98dade55a67",
-    "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/",
-    "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
-    "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai"
+    "https://news.ycombinator.com/item?id=50831570",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   ]
 }

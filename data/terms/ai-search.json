@@ -3,18 +3,19 @@
   "slug": "ai-search",
   "first_seen": "2026-06-27",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 64,
-  "source_diversity_score": 33,
-  "opportunity_score": 68,
+  "source_diversity_score": 67,
+  "opportunity_score": 75,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.mcpfolio.com",
-    "https://github.com/alicexixi85/geo-seo-mcp-pro",
-    "https://www.searchenginejournal.com/why-building-trust-through-real-people-stands-the-test-of-time-in-seo-ai-search/598110/"
+    "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "https://vsrank.net/en/blog/ai-citations-bulgarian-vs-english/",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
   ]
 }

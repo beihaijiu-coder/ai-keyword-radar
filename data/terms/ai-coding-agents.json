@@ -5,18 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 5,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 98,
   "source_diversity_score": 33,
-  "opportunity_score": 86,
-  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "opportunity_score": 82,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://github.com/andypitcher/ponytail-sec",
-    "https://comemor.tech/",
-    "https://ringleader.dev/blog/introducing-ringleader/",
-    "https://github.com/Cliping2077/somnia",
-    "https://github.com/dhanushkumarsivaji/kerf-cli"
+    "https://www.mindstudio.ai/blog/rex-terminal-mitchell-hashimoto",
+    "https://github.com/LIT-Protocol/boxcop",
+    "https://mogmux.pdl.wtf/"
   ]
 }

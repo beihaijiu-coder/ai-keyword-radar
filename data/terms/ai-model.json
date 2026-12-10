@@ -6,18 +6,18 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 7,
+  "mention_count_recent": 6,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 68,
   "source_diversity_score": 67,
   "opportunity_score": 81,
-  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.qurren.com/reports/ai-companies-ship-retired-models",
-    "https://inferencejungle.com/",
-    "https://aimodelcalendar.com/",
-    "https://gestalt.stream/d",
-    "https://jspann.me/projects/words/"
+    "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+    "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
+    "https://extry.ai",
+    "https://github.com/gurov/brevier",
+    "https://www.nerfcheck.com/"
   ]
 }

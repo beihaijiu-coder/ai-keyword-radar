@@ -1,0 +1,20 @@
+{
+  "term": "happens when AI",
+  "slug": "happens-when-ai",
+  "first_seen": "2026-12-10",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 50,
+  "source_diversity_score": 33,
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "example_links": [
+    "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
+    "https://michaelfkane.com/products/after-moses-e-book",
+    "https://github.com/anthropics/multi-agent-political-economy"
+  ]
+}

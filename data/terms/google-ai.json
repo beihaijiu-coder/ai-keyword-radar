@@ -3,18 +3,18 @@
   "slug": "google-ai",
   "first_seen": "2026-07-24",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 42,
-  "source_diversity_score": 33,
-  "opportunity_score": 59,
+  "source_diversity_score": 67,
+  "opportunity_score": 66,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://drone.42loop.com/",
-    "https://www.dergal.co.uk/googsrc-ai-uk-google-ai-mode-tracking",
-    "https://www.reddit.com/r/GoogleColab/comments/1y86fb7/even_l4_is_unavailable/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
   ]
 }
