@@ -2426,5 +2426,13 @@
   "what happens when ai": {
     "interest": 17,
     "checked_at": "2026-12-10T11:11:39.947093+00:00"
+  },
+  "ai attacks": {
+    "interest": 4,
+    "checked_at": "2026-12-11T11:58:11.153272+00:00"
+  },
+  "ai progress": {
+    "interest": 24,
+    "checked_at": "2026-12-11T11:58:21.019119+00:00"
   }
 }

@@ -1,0 +1,22 @@
+{
+  "term": "AI Progress",
+  "slug": "ai-progress",
+  "first_seen": "2026-12-11",
+  "sources": [
+    "hackernews",
+    "rss"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 1,
+  "velocity_score": 75,
+  "search_gap_score": 76,
+  "source_diversity_score": 67,
+  "opportunity_score": 74,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "example_links": [
+    "https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html",
+    "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf",
+    "https://www.anthropic.com/research/working-papers/2026-04",
+    "https://openai.com/index/sharing-ai-progress-in-mathematics"
+  ]
+}

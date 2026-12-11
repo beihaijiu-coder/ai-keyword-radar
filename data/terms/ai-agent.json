@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 9,
+  "mention_count_recent": 13,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 13; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/evergreen-it-dev/folio",
-    "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
-    "https://github.com/standardapplied/helios-benchmark",
-    "https://nixieterminal.com",
-    "https://agentique.ch/blog/how-to-cut-ai-agent-costs-without-switching-models/"
+    "https://blog.idorobots.org/WebCrawl/",
+    "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+    "https://oid4pay.com/spec",
+    "https://anypush.app/ai-agent-approvals",
+    "https://www.youtube.com/watch?v=bwC9GoXanu8"
   ]
 }

@@ -5,18 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 6,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 99,
   "source_diversity_score": 33,
-  "opportunity_score": 86,
-  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "opportunity_score": 82,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://github.com/evergreen-it-dev/folio",
-    "https://earthskip.com/?place=starbase&trace=hn",
-    "https://extry.ai",
-    "https://nik-idc.github.io/tabui/demo",
-    "https://thestickerkitchen.com"
+    "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly",
+    "https://seek.rent",
+    "https://github.com/evergreen-it-dev/folio"
   ]
 }
