@@ -1,21 +1,20 @@
 {
-  "term": "local AI",
+  "term": "Local AI",
   "slug": "local-ai",
   "first_seen": "2026-06-10",
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 73,
   "source_diversity_score": 33,
-  "opportunity_score": 76,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 72,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
-    "https://news.ycombinator.com/item?id=50827106",
-    "https://serendipity35.net/index.php?/archives/3955-THSC-Building-a-Local-AI-Infrastructure.html",
-    "https://greencube.app/local-ai-index"
+    "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+    "https://github.com/hirushasuhan/Project-HUGUR",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware"
   ]
 }

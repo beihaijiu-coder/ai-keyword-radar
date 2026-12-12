@@ -5,18 +5,17 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 5,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 86,
   "source_diversity_score": 33,
   "opportunity_score": 81,
-  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
+    "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-    "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-    "https://twitter.com/superalesha/status/2130956967006908910",
-    "https://www.bankless.com/read/news/trace-act-would-put-kyc-on-open-weight-ai-downloads",
-    "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/"
+    "https://twitter.com/franzbruckhoff/status/2130839147124519241"
   ]
 }

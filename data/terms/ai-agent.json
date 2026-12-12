@@ -5,18 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 13,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 66,
   "source_diversity_score": 33,
-  "opportunity_score": 73,
-  "trend_note": "Recent mentions: 13; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 69,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://blog.idorobots.org/WebCrawl/",
-    "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
-    "https://oid4pay.com/spec",
-    "https://anypush.app/ai-agent-approvals",
-    "https://www.youtube.com/watch?v=bwC9GoXanu8"
+    "https://github.com/wuru960429-art/memvault",
+    "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/",
+    "https://blog.idorobots.org/WebCrawl/"
   ]
 }

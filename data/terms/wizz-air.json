@@ -1,0 +1,20 @@
+{
+  "term": "Wizz Air",
+  "slug": "wizz-air",
+  "first_seen": "2026-12-12",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 96,
+  "source_diversity_score": 33,
+  "opportunity_score": 81,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "example_links": [
+    "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+    "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764",
+    "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565"
+  ]
+}

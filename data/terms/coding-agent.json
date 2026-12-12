@@ -13,9 +13,9 @@
   "opportunity_score": 77,
   "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/pandra-io/pandra/",
     "https://rex.mindmeld360.com/blog/nine-equations-that-run-every-ai-coding-agent",
     "https://github.com/goshitsarch-eng/GoshCoder",
-    "https://github.com/Dicklesworthstone/pi_agent_rust",
-    "https://github.com/t2bhuyen/gitlab-ci-sim"
+    "https://github.com/Dicklesworthstone/pi_agent_rust"
   ]
 }

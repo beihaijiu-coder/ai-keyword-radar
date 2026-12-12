@@ -1,5 +1,5 @@
 {
-  "term": "open source AI",
+  "term": "Open Source AI",
   "slug": "open-source-ai",
   "first_seen": "2026-06-11",
   "sources": [
@@ -13,10 +13,10 @@
   "opportunity_score": 77,
   "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://osaidefense.org/",
     "https://openface.co/",
     "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
     "https://idiallo.com/byte-size/where-is-open-source-ai",
-    "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-    "https://twitter.com/LundukeJournal/status/2131197075727483002"
+    "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
   ]
 }

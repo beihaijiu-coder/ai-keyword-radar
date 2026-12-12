@@ -1,5 +1,5 @@
 {
-  "term": "AI Doesn",
+  "term": "AI doesn",
   "slug": "ai-doesn",
   "first_seen": "2026-07-28",
   "sources": [
@@ -8,13 +8,13 @@
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
-  "search_gap_score": 50,
+  "search_gap_score": 99,
   "source_diversity_score": 33,
-  "opportunity_score": 63,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "opportunity_score": 82,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://epoch.ai/publications/earthborne-rangers-benchmark",
-    "https://wilburhimself.github.io/blog/65-why-ai-doesnt-replace-software-architecture/",
-    "https://www.bloomberg.com/features/2026-karen-hao-weekend-interview/"
+    "https://www.youtube.com/watch?v=MMrkpHObLrc",
+    "https://lasergrid.app/?from=rd-hn2",
+    "https://roderick.dev/writing/2026-11-28-finish-engineering/"
   ]
 }
