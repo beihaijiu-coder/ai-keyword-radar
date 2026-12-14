@@ -13,10 +13,9 @@
   "opportunity_score": 75,
   "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://properpath.ai/resources/codex-skill-for-claude-code",
+    "https://github.com/gkganesh12/execlock",
     "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-    "https://github.com/Nom-nom-hub/agent-instincts",
-    "https://github.com/helsingin/roast",
-    "https://wallduel.com/play/"
+    "https://properpath.ai/resources/codex-skill-for-claude-code",
+    "https://github.com/Nom-nom-hub/agent-instincts"
   ]
 }
