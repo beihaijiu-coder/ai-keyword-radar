@@ -1,0 +1,20 @@
+{
+  "term": "AI cyberattacks",
+  "slug": "ai-cyberattacks",
+  "first_seen": "2026-12-15",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 4,
+  "mention_count_history": 0,
+  "velocity_score": 100,
+  "search_gap_score": 97,
+  "source_diversity_score": 33,
+  "opportunity_score": 85,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "example_links": [
+    "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+    "https://www.rnz.co.nz/news/crime-and-justice/3214914/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them",
+    "https://agentic.tracebit.com/agents-play-games/"
+  ]
+}

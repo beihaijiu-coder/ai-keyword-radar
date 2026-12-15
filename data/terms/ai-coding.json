@@ -5,17 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 5,
+  "mention_count_recent": 7,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
   "opportunity_score": 75,
-  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/gkganesh12/execlock",
-    "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-    "https://properpath.ai/resources/codex-skill-for-claude-code",
-    "https://github.com/Nom-nom-hub/agent-instincts"
+    "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html",
+    "https://github.com/ankit-aglawe/sweepy",
+    "https://offleash-sec.github.io/offleash/",
+    "https://github.com/codebyNJ/minimo",
+    "https://swfactory.org/"
   ]
 }

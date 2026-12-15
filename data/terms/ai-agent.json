@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 7,
+  "mention_count_recent": 9,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://strideinnovate.com/",
-    "https://atkachenko.com/tools/directories",
-    "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
-    "https://agentroutines.si/r",
-    "https://eremoterra.com/"
+    "https://github.com/taoeffect/dez",
+    "https://playdarkagents.com/",
+    "https://github.com/flatlogic/cadground",
+    "https://news.ycombinator.com/item?id=50897772",
+    "https://agent-sciences.org/blog/ams/"
   ]
 }
