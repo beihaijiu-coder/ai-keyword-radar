@@ -2462,5 +2462,37 @@
   "different ai": {
     "interest": 19,
     "checked_at": "2026-12-15T16:36:34.564484+00:00"
+  },
+  "why ai must": {
+    "interest": 3,
+    "checked_at": "2026-12-16T10:08:12.520997+00:00"
+  },
+  "why ai must remain": {
+    "interest": 0,
+    "checked_at": "2026-12-16T10:08:21.982647+00:00"
+  },
+  "ai must": {
+    "interest": 44,
+    "checked_at": "2026-12-16T10:08:31.934358+00:00"
+  },
+  "ai must remain": {
+    "interest": 2,
+    "checked_at": "2026-12-16T10:08:42.418961+00:00"
+  },
+  "open science": {
+    "interest": 30,
+    "checked_at": "2026-12-16T10:08:51.942299+00:00"
+  },
+  "sun why ai": {
+    "interest": 1,
+    "checked_at": "2026-12-16T10:09:02.071319+00:00"
+  },
+  "sun why ai must": {
+    "interest": 0,
+    "checked_at": "2026-12-16T10:09:11.901210+00:00"
+  },
+  "local model": {
+    "interest": 43,
+    "checked_at": "2026-12-16T10:09:22.189518+00:00"
   }
 }

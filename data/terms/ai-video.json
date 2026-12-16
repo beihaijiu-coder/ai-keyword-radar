@@ -6,17 +6,17 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 1,
-  "velocity_score": 100,
+  "velocity_score": 75,
   "search_gap_score": 63,
   "source_diversity_score": 67,
-  "opportunity_score": 79,
-  "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 69,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://wanmint.com/",
-    "https://www.youtube.com/watch?v=mItmw9n2TFg",
-    "https://news.ycombinator.com/item?id=50859500",
+    "https://aivideowatch.com",
+    "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
+    "https://news.ycombinator.com/item?id=50901528",
     "https://openai.com/index/higgsfield-longer-videos-voice"
   ]
 }

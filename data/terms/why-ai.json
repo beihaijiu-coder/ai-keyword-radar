@@ -5,16 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 42,
   "source_diversity_score": 33,
-  "opportunity_score": 59,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://www.youtube.com/watch?v=TtOoLanFzGw",
-    "https://hideandseek.bot/",
-    "https://emeraldbook.org/news/dec-0526-2/"
+    "https://twitter.com/drfeifei/status/2132898744165392806",
+    "https://x.com/drfeifei/status/2132898744165392806",
+    "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must"
   ]
 }
