@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 8,
+  "mention_count_recent": 6,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://news.ycombinator.com/item?id=50913951",
-    "https://teleon.ai",
-    "https://www.coryd.dev/posts/2026/i-will-never-engage-with-your-ai-agent",
-    "https://github.com/aamirabid-org/isolyn",
-    "https://smokesignal-arianaram.pythonanywhere.com/boards"
+    "https://heytracy.dev/",
+    "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
+    "https://www.lupovis.io/blog/ai-agent-authorised-pentest-retail-shops",
+    "https://appstorestatistics.com/aso-tools/aso-ai-agent",
+    "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c"
   ]
 }

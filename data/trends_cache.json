@@ -2494,5 +2494,13 @@
   "local model": {
     "interest": 43,
     "checked_at": "2026-12-16T10:09:22.189518+00:00"
+  },
+  "agents inside": {
+    "interest": 2,
+    "checked_at": "2026-12-17T03:07:58.658069+00:00"
+  },
+  "ai risks": {
+    "interest": 23,
+    "checked_at": "2026-12-17T03:08:08.587951+00:00"
   }
 }

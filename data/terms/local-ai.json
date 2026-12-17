@@ -1,5 +1,5 @@
 {
-  "term": "local AI",
+  "term": "Local AI",
   "slug": "local-ai",
   "first_seen": "2026-06-10",
   "sources": [
@@ -13,9 +13,9 @@
   "opportunity_score": 76,
   "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://itsfoss.com/hugging-face-decentralized-alternatives/",
-    "https://github.com/hubnx/video",
-    "https://topiki.ai/",
-    "https://github.com/mrgeorge/authentic"
+    "http://104.207.89.106:8110/",
+    "https://privateai.solutions/blog/cost-comparison-local-ai-vs-cloud/",
+    "https://runnativ.ai",
+    "https://adoptasnowman.vercel.app"
   ]
 }
