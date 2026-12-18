@@ -1,0 +1,276 @@
+{
+  "updated_at": "2026-12-18T02:01:11.890919+00:00",
+  "terms": [
+    {
+      "term": "Hi HN",
+      "slug": "hi-hn",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 99,
+      "source_diversity_score": 33,
+      "opportunity_score": 86,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://github.com/Bicycle-HQ/bicycle-app",
+        "https://github.com/TomerAberbach/profiler-md",
+        "https://www.impulselabs.ai/",
+        "https://watchdog.io/blog/watchdog"
+      ]
+    },
+    {
+      "term": "AI coding agents",
+      "slug": "ai-coding-agents",
+      "first_seen": "2026-08-28",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.perplexity.ai/hub/solutions/engineering",
+        "https://github.com/Muxlio/muxlio",
+        "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662"
+      ]
+    },
+    {
+      "term": "agents write",
+      "slug": "agents-write",
+      "first_seen": "2026-12-18",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://github.com/alienlang/alien",
+        "https://otori.ai/waf-bench",
+        "https://www.aviator.co/blog/review-ai-code/"
+      ]
+    },
+    {
+      "term": "Muse Video",
+      "slug": "muse-video",
+      "first_seen": "2026-07-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 97,
+      "source_diversity_score": 33,
+      "opportunity_score": 81,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "https://research.meta.ai/blog/muse-video2-and-image2"
+      ]
+    },
+    {
+      "term": "prompt injection",
+      "slug": "prompt-injection",
+      "first_seen": "2026-07-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 83,
+      "source_diversity_score": 33,
+      "opportunity_score": 76,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://github.com/12123124/0prompt",
+        "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "https://browsesafe.perplexity.ai/leaderboard/"
+      ]
+    },
+    {
+      "term": "AI coding",
+      "slug": "ai-coding",
+      "first_seen": "2026-08-27",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 5,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.perplexity.ai/hub/solutions/engineering",
+        "https://whiteboard.build/",
+        "https://github.com/Muxlio/muxlio",
+        "https://justin.searls.co/takes/2026-12-09-20h59m50s/",
+        "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662"
+      ]
+    },
+    {
+      "term": "AI agent",
+      "slug": "ai-agent",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 6,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.alexghr.me/blog/nix-agent-sandbox/",
+        "https://github.com/openspans/openspans",
+        "https://github.com/thewulf7/pamet",
+        "https://medium.com/@firozansar/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant-9bd6051f11fa",
+        "https://github.com/Kram-Org/relay"
+      ]
+    },
+    {
+      "term": "AI labs",
+      "slug": "ai-labs",
+      "first_seen": "2026-07-23",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 63,
+      "source_diversity_score": 33,
+      "opportunity_score": 72,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://unemploymentlabs.com/checkpoint-forensics-2",
+        "https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/",
+        "https://www.boorix.com/research/spv-check/",
+        "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai"
+      ]
+    },
+    {
+      "term": "AI Companies",
+      "slug": "ai-companies",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 62,
+      "source_diversity_score": 33,
+      "opportunity_score": 71,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+        "https://news.ycombinator.com/item?id=50937775",
+        "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/",
+        "https://www.doj.nh.gov/news-and-media/new-hampshire-coalition-sue-require-safety-oversight-leading-ai-companies-stop"
+      ]
+    },
+    {
+      "term": "Claude Code",
+      "slug": "claude-code",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 5,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 59,
+      "source_diversity_score": 33,
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://coderats.llc/",
+        "https://github.com/Bicycle-HQ/bicycle-app",
+        "https://www.impulselabs.ai/",
+        "https://www.dockazor.com/",
+        "https://karea.app"
+      ]
+    },
+    {
+      "term": "AI can",
+      "slug": "ai-can",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 1,
+      "velocity_score": 100,
+      "search_gap_score": 38,
+      "source_diversity_score": 67,
+      "opportunity_score": 69,
+      "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50942974",
+        "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
+        "https://twitter.com/ecombreaker/status/2133408846182060323",
+        "https://www.hellofrommyai.com/",
+        "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+      ]
+    },
+    {
+      "term": "free AI",
+      "slug": "free-ai",
+      "first_seen": "2026-07-11",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 54,
+      "source_diversity_score": 33,
+      "opportunity_score": 64,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://all.adot.ai/",
+        "https://freeainexus.com",
+        "https://betterhumanizer.ai/"
+      ]
+    },
+    {
+      "term": "AI has",
+      "slug": "ai-has",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 46,
+      "source_diversity_score": 33,
+      "opportunity_score": 61,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://fold.page/",
+        "https://news.ycombinator.com/item?id=50936378",
+        "https://parfumtracker.app/en"
+      ]
+    }
+  ]
+}

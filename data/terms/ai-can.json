@@ -6,17 +6,18 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 1,
-  "velocity_score": 75,
+  "velocity_score": 100,
   "search_gap_score": 38,
   "source_diversity_score": 67,
-  "opportunity_score": 59,
-  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 69,
+  "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://github.com/Maxteabag/turbotap",
-    "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/",
-    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "https://openai.com/index/the-work-now-within-reach"
+    "https://news.ycombinator.com/item?id=50942974",
+    "https://www.ggd.world/p/how-ai-can-revolutionize-historical",
+    "https://twitter.com/ecombreaker/status/2133408846182060323",
+    "https://www.hellofrommyai.com/",
+    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
   ]
 }

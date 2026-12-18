@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 7,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
   "opportunity_score": 75,
-  "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662",
-    "https://github.com/paveljee/dryscala",
-    "https://news.ycombinator.com/item?id=50926250",
-    "https://www.span.app/blog/ai-coding-business-impact",
-    "https://news.ycombinator.com/item?id=50920665"
+    "https://www.perplexity.ai/hub/solutions/engineering",
+    "https://whiteboard.build/",
+    "https://github.com/Muxlio/muxlio",
+    "https://justin.searls.co/takes/2026-12-09-20h59m50s/",
+    "https://medium.com/@rvprasad/why-havent-i-warmed-up-to-ai-coding-agents-79a4d61a3662"
   ]
 }
