@@ -1,20 +1,22 @@
 {
-  "term": "Does AI",
+  "term": "does AI",
   "slug": "does-ai",
   "first_seen": "2026-09-21",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
-  "mention_count_history": 0,
-  "velocity_score": 90,
+  "mention_count_history": 1,
+  "velocity_score": 75,
   "search_gap_score": 34,
-  "source_diversity_score": 33,
-  "opportunity_score": 56,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "source_diversity_score": 67,
+  "opportunity_score": 57,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://www.scanora.ai",
-    "https://cacm.acm.org/blogcacm/when-does-ai-stop-needing-us/",
-    "https://www.nber.org/papers/w35720"
+    "https://antekapetanovic.com/blog/why-does-ai-writing-feel-so-boring/",
+    "https://news.ycombinator.com/item?id=50949081",
+    "https://news.ycombinator.com/item?id=50947039",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   ]
 }

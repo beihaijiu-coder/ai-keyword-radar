@@ -2506,5 +2506,9 @@
   "agents write": {
     "interest": 2,
     "checked_at": "2026-12-18T02:01:36.157787+00:00"
+  },
+  "inkling interaction": {
+    "interest": 0,
+    "checked_at": "2026-12-19T01:58:00.796052+00:00"
   }
 }

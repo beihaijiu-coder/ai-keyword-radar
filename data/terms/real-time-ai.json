@@ -3,18 +3,19 @@
   "slug": "real-time-ai",
   "first_seen": "2026-07-10",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 70,
-  "source_diversity_score": 33,
-  "opportunity_score": 71,
+  "source_diversity_score": 67,
+  "opportunity_score": 77,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.ello.com/blog/teaching-a-child-in-1000-ms",
-    "https://ghostinterview.dev",
-    "https://amotionsinc.com/blogs/how-to-use-amotions-ai-zoom-app"
+    "https://thepeeky.com/",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   ]
 }

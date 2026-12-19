@@ -5,17 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 99,
   "source_diversity_score": 33,
   "opportunity_score": 86,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://github.com/epoko77-ai/ai-talk-behind",
-    "https://ai-slop-machine.pages.dev/",
-    "https://aicharacterswap.org",
-    "https://github.com/ai-council-io/ai-council"
+    "https://github.com/citizenadam/kingbalancemusic",
+    "https://socketindex.com/",
+    "https://news.ycombinator.com/item?id=50949563",
+    "https://aitankarena.com/",
+    "https://hemanth1999k.github.io/ai-code-review/"
   ]
 }

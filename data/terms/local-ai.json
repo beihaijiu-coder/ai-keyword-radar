@@ -5,17 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 73,
   "source_diversity_score": 33,
-  "opportunity_score": 76,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 72,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "http://104.207.89.106:8110/",
-    "https://privateai.solutions/blog/cost-comparison-local-ai-vs-cloud/",
-    "https://runnativ.ai",
-    "https://adoptasnowman.vercel.app"
+    "https://github.com/Dmytroportianka/local-ai-toolkit",
+    "https://github.com/juralle/nery",
+    "https://github.com/prokurorus/local-ai-assistant-blueprint"
   ]
 }
