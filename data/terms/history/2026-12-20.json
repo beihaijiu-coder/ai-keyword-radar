@@ -1,0 +1,512 @@
+{
+  "updated_at": "2026-12-20T01:45:45.950763+00:00",
+  "terms": [
+    {
+      "term": "Google DeepMind",
+      "slug": "google-deepmind",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 89,
+      "source_diversity_score": 67,
+      "opportunity_score": 89,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      ]
+    },
+    {
+      "term": "AI tool puts",
+      "slug": "ai-tool-puts",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 87,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+        "https://text.npr.org/nx-s1-6082261"
+      ]
+    },
+    {
+      "term": "AI tool puts flying",
+      "slug": "ai-tool-puts-flying",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 87,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+        "https://text.npr.org/nx-s1-6082261"
+      ]
+    },
+    {
+      "term": "HN AI",
+      "slug": "hn-ai",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://aiplandiff.com/",
+        "https://github.com/citizenadam/kingbalancemusic",
+        "https://socketindex.com/"
+      ]
+    },
+    {
+      "term": "Tell HN",
+      "slug": "tell-hn",
+      "first_seen": "2026-06-08",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50968901",
+        "https://news.ycombinator.com/item?id=50968353",
+        "https://news.ycombinator.com/item?id=50953524"
+      ]
+    },
+    {
+      "term": "slow AI development",
+      "slug": "slow-ai-development",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50968692",
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+      ]
+    },
+    {
+      "term": "Leading Google AI",
+      "slug": "leading-google-ai",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "Leading Google AI researcher",
+      "slug": "leading-google-ai-researcher",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "Google AI researcher resigns",
+      "slug": "google-ai-researcher-resigns",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "AI researcher resigns",
+      "slug": "ai-researcher-resigns",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "AI researcher resigns warning",
+      "slug": "ai-researcher-resigns-warning",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "Show HN AI",
+      "slug": "show-hn-ai",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 99,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://aiplandiff.com/",
+        "https://github.com/citizenadam/kingbalancemusic",
+        "https://socketindex.com/"
+      ]
+    },
+    {
+      "term": "Google AI researcher",
+      "slug": "google-ai-researcher",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "AI Chernobyl",
+      "slug": "ai-chernobyl",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "AI researcher",
+      "slug": "ai-researcher",
+      "first_seen": "2026-09-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 95,
+      "source_diversity_score": 33,
+      "opportunity_score": 81,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+      ]
+    },
+    {
+      "term": "Muse Glimmer",
+      "slug": "muse-glimmer",
+      "first_seen": "2026-08-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 95,
+      "source_diversity_score": 33,
+      "opportunity_score": 81,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://unsloth.ai/docs/models/muse-glimmer",
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://research.meta.ai/blog/muse-glimmer-1-5"
+      ]
+    },
+    {
+      "term": "AI tool",
+      "slug": "ai-tool",
+      "first_seen": "2026-06-16",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 1,
+      "velocity_score": 100,
+      "search_gap_score": 65,
+      "source_diversity_score": 67,
+      "opportunity_score": 79,
+      "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+        "https://text.npr.org/nx-s1-6082261",
+        "https://openai.com/index/sullivan-cromwell"
+      ]
+    },
+    {
+      "term": "fear AI",
+      "slug": "fear-ai",
+      "first_seen": "2026-12-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 84,
+      "source_diversity_score": 33,
+      "opportunity_score": 76,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+        "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai"
+      ]
+    },
+    {
+      "term": "AI development",
+      "slug": "ai-development",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 68,
+      "source_diversity_score": 33,
+      "opportunity_score": 74,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50968692",
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+        "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
+      ]
+    },
+    {
+      "term": "AI agent",
+      "slug": "ai-agent",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 8,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://weeknights.org/",
+        "https://sanshead.com/",
+        "https://ctrlwhy.web.app",
+        "https://news.ycombinator.com/item?id=50962378",
+        "https://telosplatforms.com/products/distribution-factory"
+      ]
+    },
+    {
+      "term": "slow AI",
+      "slug": "slow-ai",
+      "first_seen": "2026-09-14",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 76,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50968692",
+        "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development"
+      ]
+    },
+    {
+      "term": "AI can",
+      "slug": "ai-can",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 1,
+      "velocity_score": 100,
+      "search_gap_score": 38,
+      "source_diversity_score": 67,
+      "opportunity_score": 69,
+      "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50971917",
+        "https://news.ycombinator.com/item?id=50963622",
+        "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+        "https://log.switchupcb.com/logs/3379909111486349312__t_master-philosophical-archive-caleb-senza/",
+        "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+      ]
+    },
+    {
+      "term": "AI tools",
+      "slug": "ai-tools",
+      "first_seen": "2026-08-16",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 63,
+      "source_diversity_score": 33,
+      "opportunity_score": 68,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+        "https://news.ycombinator.com/item?id=50957580",
+        "https://sapphire-lang.org/playground/"
+      ]
+    },
+    {
+      "term": "AI chatbot",
+      "slug": "ai-chatbot",
+      "first_seen": "2026-09-02",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 58,
+      "source_diversity_score": 33,
+      "opportunity_score": 66,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+        "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html"
+      ]
+    },
+    {
+      "term": "AI use",
+      "slug": "ai-use",
+      "first_seen": "2026-07-04",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 1,
+      "velocity_score": 75,
+      "search_gap_score": 45,
+      "source_diversity_score": 67,
+      "opportunity_score": 61,
+      "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=50963535",
+        "https://news.ycombinator.com/item?id=50962378",
+        "https://openai.com/index/enterprise-ai-in-2027",
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ]
+    },
+    {
+      "term": "Google AI",
+      "slug": "google-ai",
+      "first_seen": "2026-07-24",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 1,
+      "velocity_score": 75,
+      "search_gap_score": 42,
+      "source_diversity_score": 67,
+      "opportunity_score": 60,
+      "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      ]
+    }
+  ]
+}

@@ -3,19 +3,18 @@
   "slug": "muse-glimmer",
   "first_seen": "2026-08-10",
   "sources": [
-    "hackernews",
-    "rss"
+    "hackernews"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 95,
-  "source_diversity_score": 67,
-  "opportunity_score": 87,
+  "source_diversity_score": 33,
+  "opportunity_score": 81,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://kgptalkie.com/tutorials/generative-ai/qwen-3-8-27b-vs-nemotron-3-5-vs-muse-glimmer",
-    "https://pytorch.org/blog/fast-ondevice-agentic-ai-with-executorch/",
-    "https://huggingface.co/blog/muse-glimmer"
+    "https://unsloth.ai/docs/models/muse-glimmer",
+    "https://dev.meta.ai/models/muse-glimmer",
+    "https://research.meta.ai/blog/muse-glimmer-1-5"
   ]
 }

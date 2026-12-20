@@ -2510,5 +2510,53 @@
   "inkling interaction": {
     "interest": 0,
     "checked_at": "2026-12-19T01:58:00.796052+00:00"
+  },
+  "google deepmind": {
+    "interest": 11,
+    "checked_at": "2026-12-20T01:45:52.833999+00:00"
+  },
+  "ai tool puts": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:46:02.770897+00:00"
+  },
+  "ai tool puts flying": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:46:12.819836+00:00"
+  },
+  "fear ai": {
+    "interest": 16,
+    "checked_at": "2026-12-20T01:46:22.880120+00:00"
+  },
+  "slow ai development": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:46:32.883651+00:00"
+  },
+  "leading google ai": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:46:42.854232+00:00"
+  },
+  "leading google ai researcher": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:46:52.902710+00:00"
+  },
+  "google ai researcher": {
+    "interest": 2,
+    "checked_at": "2026-12-20T01:47:02.882029+00:00"
+  },
+  "google ai researcher resigns": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:47:12.821134+00:00"
+  },
+  "ai researcher resigns": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:47:22.801162+00:00"
+  },
+  "ai researcher resigns warning": {
+    "interest": 0,
+    "checked_at": "2026-12-20T01:47:32.817659+00:00"
+  },
+  "ai chernobyl": {
+    "interest": 2,
+    "checked_at": "2026-12-20T01:47:42.824382+00:00"
   }
 }

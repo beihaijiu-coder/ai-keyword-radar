@@ -1,0 +1,20 @@
+{
+  "term": "Google DeepMind",
+  "slug": "google-deepmind",
+  "first_seen": "2026-12-20",
+  "sources": [
+    "hackernews",
+    "rss"
+  ],
+  "mention_count_recent": 4,
+  "mention_count_history": 0,
+  "velocity_score": 100,
+  "search_gap_score": 89,
+  "source_diversity_score": 67,
+  "opportunity_score": 89,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "example_links": [
+    "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  ]
+}

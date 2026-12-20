@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 9,
+  "mention_count_recent": 8,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://telosplatforms.com/products/distribution-factory",
-    "https://bloodynora.ai/",
-    "https://battle.training/bots/costy-lodestar",
-    "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
-    "https://stack-marketing-agent.sites.devstack.run/?src=hn"
+    "https://weeknights.org/",
+    "https://sanshead.com/",
+    "https://ctrlwhy.web.app",
+    "https://news.ycombinator.com/item?id=50962378",
+    "https://telosplatforms.com/products/distribution-factory"
   ]
 }
