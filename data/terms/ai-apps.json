@@ -1,5 +1,5 @@
 {
-  "term": "AI Apps",
+  "term": "AI apps",
   "slug": "ai-apps",
   "first_seen": "2026-10-07",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 64,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.akashbajwa.co/p/openais-b2b-marketplace-the-hyperscaler",
-    "https://github.com/unionst/swift-chat-ai-starter",
-    "https://www.a16z.news/p/top-100-consumer-ai-apps-seventh"
+    "https://capy.run/",
+    "https://github.com/odtboun/app-harness",
+    "https://aruvisoft.in/ottu"
   ]
 }

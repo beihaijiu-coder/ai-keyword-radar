@@ -5,16 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 42,
   "source_diversity_score": 33,
-  "opportunity_score": 63,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 59,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-    "https://ethos-browser.com/blog/five-rounds-of-agent-field-testing",
-    "http://dx.doi.org/10.2139/ssrn.7799579"
+    "https://tangenteffect.com/posts/the-chefs-won/",
+    "https://isellsoap.net/articles/after-opening-up/",
+    "https://memgraph.com/blog/why-ai-memory-should-keep-agent-history"
   ]
 }
