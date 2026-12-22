@@ -2562,5 +2562,53 @@
   "frontier ai labs": {
     "interest": 1,
     "checked_at": "2026-12-21T01:56:52.546452+00:00"
+  },
+  "model can": {
+    "interest": 66,
+    "checked_at": "2026-12-22T03:45:01.330385+00:00"
+  },
+  "after agents": {
+    "interest": 4,
+    "checked_at": "2026-12-22T03:45:11.330010+00:00"
+  },
+  "ai clone": {
+    "interest": 7,
+    "checked_at": "2026-12-22T03:45:21.352153+00:00"
+  },
+  "bottleneck rapid ai": {
+    "interest": 0,
+    "checked_at": "2026-12-22T03:45:31.276551+00:00"
+  },
+  "bottleneck rapid ai prototyping": {
+    "interest": 0,
+    "checked_at": "2026-12-22T03:45:41.351139+00:00"
+  },
+  "rapid ai": {
+    "interest": 6,
+    "checked_at": "2026-12-22T03:45:51.311359+00:00"
+  },
+  "rapid ai prototyping": {
+    "interest": 0,
+    "checked_at": "2026-12-22T03:46:01.265701+00:00"
+  },
+  "ai prototyping": {
+    "interest": 0,
+    "checked_at": "2026-12-22T03:46:11.330255+00:00"
+  },
+  "model specializer": {
+    "interest": 0,
+    "checked_at": "2026-12-22T03:46:21.322229+00:00"
+  },
+  "model after": {
+    "interest": 39,
+    "checked_at": "2026-12-22T03:46:31.347988+00:00"
+  },
+  "ai guardrails": {
+    "interest": 10,
+    "checked_at": "2026-12-22T03:46:41.280701+00:00"
+  },
+  "agents create": {
+    "interest": 11,
+    "checked_at": "2026-12-22T03:46:51.308148+00:00"
   }
 }
