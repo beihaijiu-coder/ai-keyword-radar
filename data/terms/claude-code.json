@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 8,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 59,
   "source_diversity_score": 33,
   "opportunity_score": 70,
-  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://www.ampup.ai/blog/claude-code-wrapped",
+    "https://www.ampup.ai/blog/claude-code-token-usage",
+    "https://news.ycombinator.com/item?id=51010557",
     "https://news.ycombinator.com/item?id=51001420",
-    "https://lexfridman.com/boris-cherny-katelyn-lesse/",
-    "https://olivares.ai/",
-    "https://news.ycombinator.com/item?id=50991552",
-    "https://github.com/CryogenicPlanet/agent-compress"
+    "https://lexfridman.com/boris-cherny-katelyn-lesse/"
   ]
 }

@@ -1,20 +1,21 @@
 {
-  "term": "AI Labs",
+  "term": "AI labs",
   "slug": "ai-labs",
   "first_seen": "2026-07-23",
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 63,
   "source_diversity_score": 33,
-  "opportunity_score": 68,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 72,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
-    "https://news.ycombinator.com/item?id=50978187",
-    "https://www.vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities"
+    "https://news.ycombinator.com/item?id=51017485",
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+    "https://www.adriankrebs.ch/hn-lab-sentiment"
   ]
 }

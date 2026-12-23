@@ -5,18 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 5,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 75,
   "source_diversity_score": 33,
-  "opportunity_score": 77,
-  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 73,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
-    "https://news.ycombinator.com/item?id=50884249",
-    "https://jyn.dev/rust-llms-and-open-source-funding/",
-    "https://troubleddreams.animalabs.ai/",
-    "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/"
+    "https://www.loc.gov/resource/sn83030272/1879-05-04/ed-1/?sp=2&r=0.04,0.525,0.875,0.686,0",
+    "https://news.ycombinator.com/item?id=51010397",
+    "https://gradientflow.substack.com/p/i-scrapped-my-list-of-ai-coding-tips"
   ]
 }

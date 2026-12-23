@@ -5,16 +5,17 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 37,
   "source_diversity_score": 33,
-  "opportunity_score": 57,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 61,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://colossus.com/article/ai-will-not-make-you-rich/",
-    "https://news.ycombinator.com/item?id=50549411",
-    "https://news.ycombinator.com/item?id=50542654"
+    "https://news.ycombinator.com/item?id=51010164",
+    "https://news.ycombinator.com/item?id=51009233",
+    "https://darka.app/blog/this-ai-will-actually-take-over-your-job",
+    "https://news.ycombinator.com/item?id=51000157"
   ]
 }

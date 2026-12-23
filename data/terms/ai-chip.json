@@ -5,16 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 6,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 72,
   "source_diversity_score": 33,
-  "opportunity_score": 71,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 75,
+  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.scribd.com/document/1104073539/jensenhuangtranscript-pdf",
-    "https://asiaai.fyi/nvidia-acknowledges-ai-chip-smuggling-china/",
-    "https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip"
+    "https://www.decodingdiscontinuity.com/p/us-ai-chip-export-controls-china-deepseek-minimax",
+    "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+    "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+    "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae",
+    "https://baike.baidu.com/en/item/Zhenwu%20M890/4005628"
   ]
 }

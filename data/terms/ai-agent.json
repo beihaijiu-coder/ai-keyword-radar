@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 12,
+  "mention_count_recent": 9,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 12; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 9; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://app.tbx.ai/debug-detective",
-    "https://lispm.ai/agent/",
-    "https://github.com/boxlite-ai/boxlite",
-    "https://github.com/OWASP/legacy2mcp",
-    "https://github.com/TanbirRamim/orchez"
+    "https://github.com/riponcm/CharAI",
+    "https://truediff.onetothousand.com",
+    "https://github.com/thom-heinrich/piratecontextprotocol",
+    "https://twitter.com/bashtwigs/status/2135405010015953311",
+    "https://pawelbrodzinski.substack.com/p/an-ai-agent-is-not-your-next-customer"
   ]
 }

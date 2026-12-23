@@ -1,5 +1,5 @@
 {
-  "term": "open source AI",
+  "term": "Open source AI",
   "slug": "open-source-ai",
   "first_seen": "2026-06-11",
   "sources": [
@@ -13,9 +13,9 @@
   "opportunity_score": 77,
   "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/skill-hub-xyz/autopilot-oss",
-    "https://news.ycombinator.com/item?id=50918944",
-    "https://openintelligence.foundation/open-source-ai-taxonomy/",
-    "https://github.com/certeu/vigilo"
+    "https://github.com/yaotsakpo/barth",
+    "https://github.com/y-times-y/ytimesy",
+    "https://github.com/inferazo/inferazo",
+    "https://github.com/cline/cline"
   ]
 }

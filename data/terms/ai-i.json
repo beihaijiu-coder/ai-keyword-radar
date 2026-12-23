@@ -5,16 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 6,
   "mention_count_history": 0,
-  "velocity_score": 90,
+  "velocity_score": 100,
   "search_gap_score": 68,
   "source_diversity_score": 33,
-  "opportunity_score": 70,
-  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 74,
+  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://ivanca.github.io/ai/2026/12/21/if-i-could-enlist-in-a-war-against-ai/",
-    "https://news.ycombinator.com/item?id=50995779",
-    "https://news.ycombinator.com/item?id=50991552"
+    "https://news.ycombinator.com/item?id=51017363",
+    "https://news.ycombinator.com/item?id=51008079",
+    "https://slideshowreader.com/",
+    "https://github.com/grandua/Digital-Worker-Demo",
+    "https://github.com/anoaccnt/PlainDAW"
   ]
 }

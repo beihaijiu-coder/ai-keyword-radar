@@ -2610,5 +2610,17 @@
   "agents create": {
     "interest": 11,
     "checked_at": "2026-12-22T03:46:51.308148+00:00"
+  },
+  "agentic era": {
+    "interest": 0,
+    "checked_at": "2026-12-23T03:13:37.018408+00:00"
+  },
+  "ban ai": {
+    "interest": 37,
+    "checked_at": "2026-12-23T03:13:47.013547+00:00"
+  },
+  "china ai": {
+    "interest": 30,
+    "checked_at": "2026-12-23T03:13:57.007539+00:00"
   }
 }
