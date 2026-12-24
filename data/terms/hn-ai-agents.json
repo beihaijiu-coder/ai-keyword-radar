@@ -1,0 +1,20 @@
+{
+  "term": "HN AI agents",
+  "slug": "hn-ai-agents",
+  "first_seen": "2026-12-24",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 50,
+  "source_diversity_score": 33,
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "example_links": [
+    "https://github.com/duelpointai/duelpoint-bench",
+    "https://news.ycombinator.com/item?id=51026774",
+    "https://www.twitch.tv/bandailabs"
+  ]
+}

@@ -1,21 +1,22 @@
 {
-  "term": "Open source AI",
+  "term": "open source AI",
   "slug": "open-source-ai",
   "first_seen": "2026-06-11",
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 6,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 76,
   "source_diversity_score": 33,
   "opportunity_score": 77,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/yaotsakpo/barth",
-    "https://github.com/y-times-y/ytimesy",
-    "https://github.com/inferazo/inferazo",
-    "https://github.com/cline/cline"
+    "https://news.ycombinator.com/item?id=51029625",
+    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "https://news.ycombinator.com/item?id=51023703",
+    "https://github.com/Scalerize/InfiniteGpu",
+    "https://github.com/Kanai2003/shelp"
   ]
 }

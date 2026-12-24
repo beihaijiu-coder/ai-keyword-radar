@@ -1,20 +1,21 @@
 {
-  "term": "agentic coding",
+  "term": "Agentic coding",
   "slug": "agentic-coding",
   "first_seen": "2026-11-18",
   "sources": [
-    "hackernews"
+    "hackernews",
+    "rss"
   ],
   "mention_count_recent": 3,
   "mention_count_history": 0,
   "velocity_score": 90,
   "search_gap_score": 89,
-  "source_diversity_score": 33,
-  "opportunity_score": 78,
+  "source_diversity_score": 67,
+  "opportunity_score": 85,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://starsling.dev",
-    "https://github.com/sourpatchdad/patchboard",
-    "https://github.com/bestboyhq/malini"
+    "https://news.ycombinator.com/item?id=51028081",
+    "https://github.com/PlotJuggler/PlotJuggler",
+    "https://huggingface.co/blog/qwen4-harness-adapters"
   ]
 }
