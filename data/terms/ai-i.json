@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 6,
+  "mention_count_recent": 8,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 68,
   "source_diversity_score": 33,
   "opportunity_score": 74,
-  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://news.ycombinator.com/item?id=51042923",
-    "https://whyaiisbad.com/",
-    "https://tokengobbler.vercel.app/",
-    "https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12",
-    "https://news.ycombinator.com/item?id=51028081"
+    "https://news.ycombinator.com/item?id=51052260",
+    "https://rustinrust.com/",
+    "https://news.ycombinator.com/item?id=51048526",
+    "https://news.ycombinator.com/item?id=51048140",
+    "https://news.ycombinator.com/item?id=51042923"
   ]
 }

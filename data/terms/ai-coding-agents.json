@@ -1,22 +1,20 @@
 {
-  "term": "AI coding agents",
+  "term": "AI Coding Agents",
   "slug": "ai-coding-agents",
   "first_seen": "2026-08-28",
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 5,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 98,
   "source_diversity_score": 33,
-  "opportunity_score": 86,
-  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+  "opportunity_score": 82,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://ai-arena.dev",
-    "https://olivares.ai/",
-    "https://github.com/rehearsal-labs/roomkey",
-    "https://news.ycombinator.com/item?id=50991552",
-    "https://github.com/sigmashakeinc/sigmashake"
+    "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+    "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+    "https://github.com/syrax90/mobaide"
   ]
 }
