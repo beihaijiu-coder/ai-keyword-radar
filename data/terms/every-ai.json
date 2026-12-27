@@ -1,5 +1,5 @@
 {
-  "term": "every AI",
+  "term": "Every AI",
   "slug": "every-ai",
   "first_seen": "2026-06-21",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 70,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://botmail.pro/",
-    "https://everyainame.com/",
-    "https://news.ycombinator.com/item?id=50031447"
+    "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+    "https://github.com/syrax90/mobaide",
+    "https://github.com/2501224066/yolo-ai"
   ]
 }

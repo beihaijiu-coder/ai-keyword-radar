@@ -1,5 +1,5 @@
 {
-  "term": "if AI",
+  "term": "If AI",
   "slug": "if-ai",
   "first_seen": "2026-06-09",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 62,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://www.reddit.com/r/antiai/comments/1yjcxpf/i_dont_think_life_is_worth_living_if_ai_is_going/",
-    "https://www.youtube.com/watch?v=Y75duRIVflM",
-    "https://www.modelbias.ai/consensus-bench"
+    "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "https://steady.page/de/ocomplexity/posts/16d6b7bb-3d61-40ff-a4a3-342d472d80c4",
+    "https://blog.ziade.org/2026/12/23/humans-kept-the-conversation/"
   ]
 }

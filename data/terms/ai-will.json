@@ -5,17 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 37,
   "source_diversity_score": 33,
-  "opportunity_score": 61,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 57,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://news.ycombinator.com/item?id=51010164",
-    "https://news.ycombinator.com/item?id=51009233",
-    "https://darka.app/blog/this-ai-will-actually-take-over-your-job",
-    "https://news.ycombinator.com/item?id=51000157"
+    "https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk",
+    "https://news.ycombinator.com/item?id=51060159",
+    "https://github.com/bishonen/klatka"
   ]
 }
