@@ -1,0 +1,22 @@
+{
+  "term": "AI help",
+  "slug": "ai-help",
+  "first_seen": "2026-12-28",
+  "sources": [
+    "hackernews",
+    "rss"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 1,
+  "velocity_score": 75,
+  "search_gap_score": 70,
+  "source_diversity_score": 67,
+  "opportunity_score": 71,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "example_links": [
+    "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+    "https://franklee.me/writing/identifying-anonymous-18th-century-music",
+    "https://promptdatabased.com/prompt-finder",
+    "https://openai.com/index/introducing-medchembench"
+  ]
+}
