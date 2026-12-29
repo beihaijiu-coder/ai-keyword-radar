@@ -5,17 +5,16 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 0,
-  "velocity_score": 100,
+  "velocity_score": 90,
   "search_gap_score": 49,
   "source_diversity_score": 33,
-  "opportunity_score": 66,
-  "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 62,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://news.ycombinator.com/item?id=51070265",
-    "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-    "https://steady.page/de/ocomplexity/posts/16d6b7bb-3d61-40ff-a4a3-342d472d80c4",
-    "https://blog.ziade.org/2026/12/23/humans-kept-the-conversation/"
+    "https://news.ycombinator.com/item?id=51096438",
+    "https://news.ycombinator.com/item?id=51092820",
+    "https://nubis.ma/philosophy/money-as-a-database-part-2-ai/"
   ]
 }

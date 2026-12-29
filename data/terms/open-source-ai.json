@@ -1,5 +1,5 @@
 {
-  "term": "open source AI",
+  "term": "Open source AI",
   "slug": "open-source-ai",
   "first_seen": "2026-06-11",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 73,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/weijianzhg/edgeforager",
-    "https://news.ycombinator.com/item?id=51029625",
-    "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    "https://github.com/RenwayAILab/automated-ai-trading-bot",
+    "https://charterhq.io/",
+    "https://github.com/giulioea/DiodeBug-core"
   ]
 }

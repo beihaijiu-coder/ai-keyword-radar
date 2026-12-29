@@ -13,10 +13,10 @@
   "opportunity_score": 74,
   "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://news.ycombinator.com/item?id=51095428",
+    "https://news.ycombinator.com/item?id=51083576",
     "https://www.opencores.ai/",
     "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
-    "https://news.ycombinator.com/item?id=51076993",
-    "https://news.ycombinator.com/item?id=51072284",
-    "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE"
+    "https://news.ycombinator.com/item?id=51076993"
   ]
 }
