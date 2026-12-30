@@ -1,5 +1,5 @@
 {
-  "term": "AI Coding Agents",
+  "term": "AI coding agents",
   "slug": "ai-coding-agents",
   "first_seen": "2026-08-28",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 82,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
   "example_links": [
-    "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
-    "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
-    "https://github.com/syrax90/mobaide"
+    "https://github.com/abapforagents/abap-for-agents-lite",
+    "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
+    "https://arxiv.org/abs/2610.32578"
   ]
 }

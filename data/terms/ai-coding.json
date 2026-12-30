@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 6,
+  "mention_count_recent": 5,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 70,
   "source_diversity_score": 33,
   "opportunity_score": 75,
-  "trend_note": "Recent mentions: 6; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/abapforagents/abap-for-agents-lite",
+    "https://blog.ziade.org/2026/12/28/local-ai-coding-completion-writing/",
     "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
     "https://chrisminnick.substack.com/p/the-ballmer-peak-in-the-age-of-ai",
-    "https://arxiv.org/abs/2610.32578",
-    "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
-    "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL"
+    "https://arxiv.org/abs/2610.32578"
   ]
 }

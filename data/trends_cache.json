@@ -2642,5 +2642,21 @@
   "can ai help": {
     "interest": 22,
     "checked_at": "2026-12-29T04:36:01.318366+00:00"
+  },
+  "gemini ai models": {
+    "interest": 7,
+    "checked_at": "2026-12-30T03:22:54.192282+00:00"
+  },
+  "two gemini ai": {
+    "interest": 2,
+    "checked_at": "2026-12-30T03:23:03.811928+00:00"
+  },
+  "two gemini ai models": {
+    "interest": 1,
+    "checked_at": "2026-12-30T03:23:13.807589+00:00"
+  },
+  "ohio state risky bet": {
+    "interest": 0,
+    "checked_at": "2026-12-30T03:23:23.791284+00:00"
   }
 }
