@@ -6,17 +6,17 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 1,
-  "velocity_score": 100,
+  "velocity_score": 75,
   "search_gap_score": 39,
   "source_diversity_score": 67,
-  "opportunity_score": 69,
-  "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 59,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
   "example_links": [
-    "https://jason-tang.vercel.app/research/cavemanbench/",
-    "https://www.bbc.com/news/articles/cj93rx4wy4dro",
-    "https://franklee.me/writing/identifying-anonymous-18th-century-music",
+    "https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9",
+    "https://github.com/arsh-infinity/pythagorean-circle",
+    "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
     "https://openai.com/index/introducing-medchembench"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "term": "AI Inference",
+  "term": "AI inference",
   "slug": "ai-inference",
   "first_seen": "2026-06-27",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 72,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
+    "https://github.com/allengeer/gpupipeline",
     "https://keln.ai/blog/ai-inference-provider-benchmark-2027",
-    "https://news.ycombinator.com/item?id=51108762",
-    "https://teale.com/"
+    "https://news.ycombinator.com/item?id=51108762"
   ]
 }

@@ -6,17 +6,18 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 3,
+  "mention_count_recent": 4,
   "mention_count_history": 1,
-  "velocity_score": 75,
+  "velocity_score": 100,
   "search_gap_score": 68,
   "source_diversity_score": 67,
-  "opportunity_score": 71,
-  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "opportunity_score": 81,
+  "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/onlychaos420/Evolve-guardian",
-    "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-    "https://vpetersson.com/podcast/s03e07/",
+    "https://gitverdict.dev/notes/bubblewrap-ai-review/",
+    "https://text.npr.org/nx-s1-6096162",
+    "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+    "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
     "https://openai.com/index/qodo-codex-plugin"
   ]
 }
