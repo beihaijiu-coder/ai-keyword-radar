@@ -1,5 +1,5 @@
 {
-  "term": "AI Company",
+  "term": "AI company",
   "slug": "ai-company",
   "first_seen": "2026-07-18",
   "sources": [
@@ -13,7 +13,8 @@
   "opportunity_score": 71,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/",
-    "https://globalnews.ca/news/12098107/canadian-ai-company-caseway-turns-away-u-s/"
+    "https://news.ycombinator.com/item?id=51138993",
+    "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+    "https://sayaimen.com"
   ]
 }

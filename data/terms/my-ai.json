@@ -1,5 +1,5 @@
 {
-  "term": "My AI",
+  "term": "my AI",
   "slug": "my-ai",
   "first_seen": "2026-06-12",
   "sources": [
@@ -13,8 +13,8 @@
   "opportunity_score": 67,
   "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://opennoe.com/",
-    "https://unpromptedsquare.com/",
-    "https://fuse.science/agents"
+    "https://github.com/Githarold/beeherd",
+    "https://news.ycombinator.com/item?id=51129320",
+    "https://benarent.co.uk/blog/ai-homelab-two-years-later/"
   ]
 }

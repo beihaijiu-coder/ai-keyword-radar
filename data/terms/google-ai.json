@@ -6,17 +6,16 @@
     "hackernews",
     "rss"
   ],
-  "mention_count_recent": 4,
+  "mention_count_recent": 3,
   "mention_count_history": 1,
-  "velocity_score": 100,
+  "velocity_score": 75,
   "search_gap_score": 42,
   "source_diversity_score": 67,
-  "opportunity_score": 70,
-  "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
+  "opportunity_score": 60,
+  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is already visible, so move quickly.",
   "example_links": [
     "https://text.npr.org/nx-s1-6096162",
     "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
-    "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
     "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   ]
