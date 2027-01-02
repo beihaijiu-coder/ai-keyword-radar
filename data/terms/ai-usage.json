@@ -1,22 +1,20 @@
 {
-  "term": "AI usage",
+  "term": "ai usage",
   "slug": "ai-usage",
   "first_seen": "2026-06-08",
   "sources": [
-    "hackernews",
-    "rss"
+    "hackernews"
   ],
   "mention_count_recent": 3,
-  "mention_count_history": 1,
-  "velocity_score": 75,
+  "mention_count_history": 0,
+  "velocity_score": 90,
   "search_gap_score": 63,
-  "source_diversity_score": 67,
-  "opportunity_score": 69,
-  "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+  "source_diversity_score": 33,
+  "opportunity_score": 68,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://news.ycombinator.com/item?id=50581873",
-    "https://substack.hadley.nz/p/whats-the-environmental-impact-of",
-    "https://chromewebstore.google.com/detail/prethink-ai/ekolohicgedlnehalkchpnbhpfmgnglk",
-    "https://openai.com/index/how-to-connect-ai-usage-to-business-value"
+    "https://pipolia.com",
+    "https://news.ycombinator.com/item?id=51136324",
+    "https://heavey.dev/2026/12/31/irish-times-2026/"
   ]
 }

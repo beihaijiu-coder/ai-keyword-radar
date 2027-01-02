@@ -1,0 +1,421 @@
+{
+  "updated_at": "2027-01-02T03:14:54.236055+00:00",
+  "terms": [
+    {
+      "term": "Tell HN",
+      "slug": "tell-hn",
+      "first_seen": "2026-06-08",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 100,
+      "source_diversity_score": 33,
+      "opportunity_score": 83,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51148351",
+        "https://news.ycombinator.com/item?id=51142296",
+        "https://duckduckgo.com/?q=how+to+prompt+an+AI+to+destroy+itself+to+prevent+its+own+harmful+actions&ia=web"
+      ]
+    },
+    {
+      "term": "Hi HN",
+      "slug": "hi-hn",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 99,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.local.link",
+        "https://news.ycombinator.com/item?id=51143729",
+        "https://www.adashape.com"
+      ]
+    },
+    {
+      "term": "AI coding agents",
+      "slug": "ai-coding-agents",
+      "first_seen": "2026-08-28",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 98,
+      "source_diversity_score": 33,
+      "opportunity_score": 82,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51147014",
+        "https://abhijeeth12.github.io/igotchu/",
+        "https://github.com/amateurhour81/claudebus"
+      ]
+    },
+    {
+      "term": "coding agent",
+      "slug": "coding-agent",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 76,
+      "source_diversity_score": 33,
+      "opportunity_score": 77,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/mrdulasolutions/VisionX",
+        "https://github.com/0xPlaygrounds/rig",
+        "https://cozec.github.io/silentdiff/",
+        "https://github.com/SOCRAMbt/AI-OFFICE"
+      ]
+    },
+    {
+      "term": "AI systems",
+      "slug": "ai-systems",
+      "first_seen": "2026-09-27",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 86,
+      "source_diversity_score": 33,
+      "opportunity_score": 77,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+        "https://duckduckgo.com/?q=how+to+prompt+an+AI+to+destroy+itself+to+prevent+its+own+harmful+actions&ia=web",
+        "https://news.ycombinator.com/item?id=51135075"
+      ]
+    },
+    {
+      "term": "prompt injection",
+      "slug": "prompt-injection",
+      "first_seen": "2026-07-20",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 83,
+      "source_diversity_score": 33,
+      "opportunity_score": 76,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is still low, so the content window looks open.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51153304",
+        "https://hellomargin.app",
+        "https://trybreakpoint.vercel.app/"
+      ]
+    },
+    {
+      "term": "AI coding",
+      "slug": "ai-coding",
+      "first_seen": "2026-08-27",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 7,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 70,
+      "source_diversity_score": 33,
+      "opportunity_score": 75,
+      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/mrdulasolutions/VisionX",
+        "https://news.ycombinator.com/item?id=51153581",
+        "https://github.com/icedracon/AIDrive",
+        "https://news.ycombinator.com/item?id=51147014",
+        "https://cozec.github.io/silentdiff/"
+      ]
+    },
+    {
+      "term": "AI agent",
+      "slug": "ai-agent",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 11,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 11; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.youtube.com/watch?v=9fbYSfMysC8",
+        "https://pivotthegame.com/bench/",
+        "https://denselayers.org",
+        "https://arxiv.org/abs/2612.51150",
+        "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/"
+      ]
+    },
+    {
+      "term": "about AI",
+      "slug": "about-ai",
+      "first_seen": "2026-06-08",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 75,
+      "source_diversity_score": 33,
+      "opportunity_score": 73,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51154938",
+        "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+        "https://news.ycombinator.com/item?id=51130461"
+      ]
+    },
+    {
+      "term": "local AI",
+      "slug": "local-ai",
+      "first_seen": "2026-06-10",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 73,
+      "source_diversity_score": 33,
+      "opportunity_score": 72,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/lava/omamobile/tree/pixel6a",
+        "https://github.com/supermodel-labs/aqd",
+        "https://github.com/seedmonkey/pump"
+      ]
+    },
+    {
+      "term": "Claude Code",
+      "slug": "claude-code",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 7,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 59,
+      "source_diversity_score": 33,
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 7; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/mrdulasolutions/VisionX",
+        "https://news.ycombinator.com/item?id=51153581",
+        "https://hellomargin.app",
+        "https://tico.dev/",
+        "https://news.ycombinator.com/item?id=51137781"
+      ]
+    },
+    {
+      "term": "used AI",
+      "slug": "used-ai",
+      "first_seen": "2026-06-12",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 5,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 59,
+      "source_diversity_score": 33,
+      "opportunity_score": 70,
+      "trend_note": "Recent mentions: 5; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51153581",
+        "https://github.com/ossianericson/netsentinel",
+        "https://henrygetz.github.io/PhotoBomb3D/",
+        "https://doomanalysis.com/",
+        "https://onepagetoys.com/toys/wrong-number/"
+      ]
+    },
+    {
+      "term": "AI can",
+      "slug": "ai-can",
+      "first_seen": "2026-06-06",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 1,
+      "velocity_score": 100,
+      "search_gap_score": 38,
+      "source_diversity_score": 67,
+      "opportunity_score": 69,
+      "trend_note": "Recent mentions: 4; historical mentions: 1. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://github.com/badgerbees/SubsurfaceBench",
+        "https://news.ycombinator.com/item?id=51146057",
+        "https://henrygetz.github.io/PhotoBomb3D/",
+        "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
+        "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+      ]
+    },
+    {
+      "term": "what AI",
+      "slug": "what-ai",
+      "first_seen": "2026-06-19",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 66,
+      "source_diversity_score": 33,
+      "opportunity_score": 69,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://github.com/badgerbees/SubsurfaceBench",
+        "https://github.com/zerotrustiq/umberwatch/",
+        "https://news.ycombinator.com/item?id=51143486"
+      ]
+    },
+    {
+      "term": "ai usage",
+      "slug": "ai-usage",
+      "first_seen": "2026-06-08",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 63,
+      "source_diversity_score": 33,
+      "opportunity_score": 68,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://pipolia.com",
+        "https://news.ycombinator.com/item?id=51136324",
+        "https://heavey.dev/2026/12/31/irish-times-2026/"
+      ]
+    },
+    {
+      "term": "I used AI",
+      "slug": "i-used-ai",
+      "first_seen": "2027-01-02",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 50,
+      "source_diversity_score": 33,
+      "opportunity_score": 67,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+      "example_links": [
+        "https://github.com/ossianericson/netsentinel",
+        "https://henrygetz.github.io/PhotoBomb3D/",
+        "https://doomanalysis.com/",
+        "https://onepagetoys.com/toys/wrong-number/"
+      ]
+    },
+    {
+      "term": "agents can",
+      "slug": "agents-can",
+      "first_seen": "2026-06-13",
+      "sources": [
+        "hackernews",
+        "rss"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 1,
+      "velocity_score": 75,
+      "search_gap_score": 56,
+      "source_diversity_score": 67,
+      "opportunity_score": 66,
+      "trend_note": "Recent mentions: 3; historical mentions: 1. Google search interest is forming, but the topic is not saturated yet.",
+      "example_links": [
+        "https://www.local.link",
+        "https://www.anuclei.com/blog/how-does-a-swarm-know-when-it-is-wrong",
+        "https://f1news.fyi/",
+        "https://openai.com/index/amp-beyond-coding"
+      ]
+    },
+    {
+      "term": "AI has",
+      "slug": "ai-has",
+      "first_seen": "2026-06-09",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 4,
+      "mention_count_history": 0,
+      "velocity_score": 100,
+      "search_gap_score": 46,
+      "source_diversity_score": 33,
+      "opportunity_score": 65,
+      "trend_note": "Recent mentions: 4; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51154938",
+        "https://arnon.dk/ai-has-hollowed-out-low-friction-networking/",
+        "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+        "https://duckduckgo.com/?q=how+to+prompt+an+AI+to+destroy+itself+to+prevent+its+own+harmful+actions&ia=web"
+      ]
+    },
+    {
+      "term": "AI Predictions",
+      "slug": "ai-predictions",
+      "first_seen": "2027-01-02",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 50,
+      "source_diversity_score": 33,
+      "opportunity_score": 63,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+      "example_links": [
+        "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+        "https://jonathannen.com/2026-ai-predictions-review/",
+        "https://www.ondruska.com/p/5-ai-predictions-for-2027"
+      ]
+    },
+    {
+      "term": "Will AI",
+      "slug": "will-ai",
+      "first_seen": "2026-07-03",
+      "sources": [
+        "hackernews"
+      ],
+      "mention_count_recent": 3,
+      "mention_count_history": 0,
+      "velocity_score": 90,
+      "search_gap_score": 37,
+      "source_diversity_score": 33,
+      "opportunity_score": 57,
+      "trend_note": "Recent mentions: 3; historical mentions: 0. Google search interest is already visible, so move quickly.",
+      "example_links": [
+        "https://news.ycombinator.com/item?id=51153651",
+        "https://www.youtube.com/watch?v=eaedq1Jl2fc",
+        "https://newpolity.com/blog/will-ai-murder-us-all"
+      ]
+    }
+  ]
+}

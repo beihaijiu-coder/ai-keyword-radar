@@ -1,0 +1,21 @@
+{
+  "term": "I used AI",
+  "slug": "i-used-ai",
+  "first_seen": "2027-01-02",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 4,
+  "mention_count_history": 0,
+  "velocity_score": 100,
+  "search_gap_score": 50,
+  "source_diversity_score": 33,
+  "opportunity_score": 67,
+  "trend_note": "Recent mentions: 4; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "example_links": [
+    "https://github.com/ossianericson/netsentinel",
+    "https://henrygetz.github.io/PhotoBomb3D/",
+    "https://doomanalysis.com/",
+    "https://onepagetoys.com/toys/wrong-number/"
+  ]
+}

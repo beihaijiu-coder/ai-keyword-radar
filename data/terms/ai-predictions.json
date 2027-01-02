@@ -1,0 +1,20 @@
+{
+  "term": "AI Predictions",
+  "slug": "ai-predictions",
+  "first_seen": "2027-01-02",
+  "sources": [
+    "hackernews"
+  ],
+  "mention_count_recent": 3,
+  "mention_count_history": 0,
+  "velocity_score": 90,
+  "search_gap_score": 50,
+  "source_diversity_score": 33,
+  "opportunity_score": 63,
+  "trend_note": "Recent mentions: 3; historical mentions: 0. Google Trends data was unavailable in the latest run.",
+  "example_links": [
+    "https://www.everydev.ai/p/blog-7-ai-predictions-for-software-development-in-2027",
+    "https://jonathannen.com/2026-ai-predictions-review/",
+    "https://www.ondruska.com/p/5-ai-predictions-for-2027"
+  ]
+}

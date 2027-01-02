@@ -5,18 +5,18 @@
   "sources": [
     "hackernews"
   ],
-  "mention_count_recent": 8,
+  "mention_count_recent": 11,
   "mention_count_history": 0,
   "velocity_score": 100,
   "search_gap_score": 66,
   "source_diversity_score": 33,
   "opportunity_score": 73,
-  "trend_note": "Recent mentions: 8; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
+  "trend_note": "Recent mentions: 11; historical mentions: 0. Google search interest is forming, but the topic is not saturated yet.",
   "example_links": [
-    "https://github.com/skprasad-korture/blood-cpp-website-kit",
-    "https://github.com/Parad0x-Labs/vool",
-    "https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9",
-    "https://github.com/matt-quant-heads-io/spool",
-    "https://agent-gym.olib.dev/"
+    "https://www.youtube.com/watch?v=9fbYSfMysC8",
+    "https://pivotthegame.com/bench/",
+    "https://denselayers.org",
+    "https://arxiv.org/abs/2612.51150",
+    "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/"
   ]
 }
